@@ -3119,7 +3119,7 @@ class AppLocalizationsRo extends AppLocalizations {
       'Găsiți CalGo, glisați și plasați widget-ul pe ecran.';
 
   @override
-  String get heroTitle => 'Urmărirea caloriilor\nmai simplă ca niciodată';
+  String get heroTitle => 'Fă o poză mesei\nși află caloriile instant';
 
   @override
   String get aiScanStep1 => 'Se identifică preparatul...';
@@ -3900,4 +3900,266 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get dishTagHealthy => 'Sănătos și ușor';
+
+  @override
+  String get onboardingSkip => 'Omite';
+
+  @override
+  String get goalGainWeightTitle => 'Creștere în greutate';
+
+  @override
+  String get basicInfoTitle => 'Informațiile tale de bază';
+
+  @override
+  String get basicInfoSubtitle =>
+      'Pentru ca CalGo să îți calculeze ținta zilnică de calorii';
+
+  @override
+  String get targetWeightOptionalHint =>
+      'Obiectiv menținere: păstrează greutatea actuală';
+
+  @override
+  String get caloriePlanTitle => 'Planul tău zilnic de calorii';
+
+  @override
+  String get caloriePlanSubtitle =>
+      'Calculat cu formula Mifflin-St Jeor și nivelul tău de activitate';
+
+  @override
+  String get mifflinFormulaNote => 'Formula Mifflin-St Jeor';
+
+  @override
+  String get projectedTimelineTitle => 'Durata estimată';
+
+  @override
+  String projectedWeeksValue(int weeks) {
+    return 'Aproximativ $weeks săptămâni';
+  }
+
+  @override
+  String projectedTargetDateNote(String targetWeight, String date) {
+    return 'Estimat să atingi $targetWeight kg până pe $date';
+  }
+
+  @override
+  String projectedMaintainNote(String targetWeight) {
+    return 'Menține-te constant în jurul valorii de $targetWeight kg';
+  }
+
+  @override
+  String get firstScanStepTitle => 'Încearcă prima scanare chiar acum';
+
+  @override
+  String get firstScanStepSubtitle =>
+      'Fotografiază masa gratuit sau alege un preparat de probă mai jos';
+
+  @override
+  String get scanRealMealButton => 'Fă o poză mesei';
+
+  @override
+  String get pickFromGalleryButton => 'Alege din galerie';
+
+  @override
+  String get trySampleDishLabel =>
+      'Nu ai mâncare lângă tine? Încearcă un preparat exemplu:';
+
+  @override
+  String mealGoalPercentBadge(int percent) {
+    return 'Această masă = $percent% din ținta ta zilnică';
+  }
+
+  @override
+  String get firstScanContinueButton => 'Super, continuă';
+
+  @override
+  String get sampleDishPhoBo => 'Phở bò (supă cu vită)';
+
+  @override
+  String get sampleDishComTam => 'Cơm tấm (orez cu porc la grătar)';
+
+  @override
+  String get sampleDishBanhMi => 'Bánh mì cu carne';
+
+  @override
+  String get sampleDishBunBo => 'Bún bò Huế';
+
+  @override
+  String get sampleDishBunCha => 'Bún chả Hà Nội';
+
+  @override
+  String get sampleDishGoiCuon => 'Gỏi cuốn (rulouri proaspete)';
+
+  @override
+  String get notifStepTitle => 'Amintește-ți să înregistrezi mesele';
+
+  @override
+  String get notifStepSubtitle =>
+      'Notificări blânde la prânz și cină ca să îți păstrezi seria de zile';
+
+  @override
+  String get lunchReminderLabel => 'Reminder prânz';
+
+  @override
+  String get dinnerReminderLabel => 'Reminder cină';
+
+  @override
+  String get enableRemindersButton => 'Activează reminderele';
+
+  @override
+  String get remindMeLaterButton => 'Mai târziu';
+
+  @override
+  String get paywallHeadlineLose => 'Slăbește sustenabil cu CalGo Pro';
+
+  @override
+  String get paywallHeadlineGain =>
+      'Crește în greutate și masă musculară cu CalGo Pro';
+
+  @override
+  String get paywallHeadlineMaintain =>
+      'Menține-ți forma și echilibrul cu CalGo Pro';
+
+  @override
+  String get paywallHeadlineDefault =>
+      'Monitorizează fiecare masă ușor cu CalGo Pro';
+
+  @override
+  String savePercentBadge(int percent) {
+    return 'Economisești $percent%';
+  }
+
+  @override
+  String monthlyEquivalentNote(String price) {
+    return 'Doar $price/lună';
+  }
+
+  @override
+  String trialOfferBadge(String period) {
+    return 'Probă gratuită $period';
+  }
+
+  @override
+  String introOfferBadge(String price) {
+    return 'Ofertă inițială $price';
+  }
+
+  @override
+  String get startFreeTrialCta => 'Începe proba gratuită';
+
+  @override
+  String get subscribeNowCta => 'Abonează-te acum';
+
+  @override
+  String get offeringsLoadError =>
+      'Nu s-au putut încărca prețurile. Te rugăm să reîncerci.';
+
+  @override
+  String get retryButton => 'Reîncearcă';
+
+  @override
+  String get manageSubscriptionSubtitle =>
+      'Schimbă planul, restaurează sau anulează oricând';
+
+  @override
+  String get mealRemindersSheetTitle => 'Remindere pentru mese';
+
+  @override
+  String get remindersOffLabel => 'Oprit';
+
+  @override
+  String get linkAccountBannerTitle => 'Salvează progresul în cloud';
+
+  @override
+  String get linkAccountBannerSubtitle =>
+      'Conectează-te cu Google sau Apple pentru sincronizare';
+
+  @override
+  String streakPillLabel(int days) {
+    return '$days zile';
+  }
+
+  @override
+  String get streakSheetTitle => 'Seria de înregistrare a meselor';
+
+  @override
+  String get streakSheetSubtitle =>
+      'Înregistrează cel puțin 1 masă pe zi pentru a păstra seria';
+
+  @override
+  String get logMealTodayButton => 'Înregistrează o masă azi';
+
+  @override
+  String get day3SummaryTitle => 'Rezumatul primelor 3 zile';
+
+  @override
+  String get day7SummaryTitle => 'Rezumatul primelor 7 zile';
+
+  @override
+  String get summaryMealsLoggedLabel => 'Mese înregistrate';
+
+  @override
+  String summaryMealsLoggedValue(int meals, int days, int totalDays) {
+    return '$meals mese ($days/$totalDays zile)';
+  }
+
+  @override
+  String get summaryAvgCaloriesLabel => 'Medie kcal vs Țintă';
+
+  @override
+  String summaryAvgCaloriesValue(int avg, int target) {
+    return '$avg / $target kcal';
+  }
+
+  @override
+  String get summaryOnTrackMessage =>
+      'Ritm excelent! Rămâi exact pe drumul bun spre ținta zilnică.';
+
+  @override
+  String get summaryKeepGoingMessage =>
+      'Continuă să înregistrezi mesele zilnic pentru recomandări mai precise.';
+
+  @override
+  String get portionSizeLabel => 'Mărimea porției';
+
+  @override
+  String get portionHalf => '0,5x';
+
+  @override
+  String get portionSmall => '0,75x';
+
+  @override
+  String get portionRegular => '1x Standard';
+
+  @override
+  String get portionLarge => '1,5x Mare';
+
+  @override
+  String get portionDouble => '2x';
+
+  @override
+  String get editDishNameButton => 'Editează numele';
+
+  @override
+  String get lowConfidenceTitle => 'Încredere scăzută — ce preparat este?';
+
+  @override
+  String get lowConfidenceSubtitle =>
+      'Alege varianta potrivită din cele 3 sugestii de mai jos:';
+
+  @override
+  String get chooseOtherDishName => 'Introdu alt nume de preparat';
+
+  @override
+  String get legalConsentPrefix => 'Am cel puțin 16 ani și sunt de acord cu';
+
+  @override
+  String get legalConsentAnd => 'și';
+
+  @override
+  String get legalConsentSuffix =>
+      '(inclusiv prelucrarea datelor sensibile de sănătate/corp și transferul transfrontalier pentru operarea serviciului).';
+
+  @override
+  String get legalConsentRequired =>
+      'Bifează caseta pentru a accepta Termenii și Politica de confidențialitate înainte de a continua.';
 }

@@ -1694,7 +1694,7 @@ class AppLocalizationsJa extends AppLocalizations {
   }
 
   @override
-  String get manageSubscription => 'サブスクリプションを管理';
+  String get manageSubscription => 'プランを管理';
 
   @override
   String get manageSubscriptionFailed => 'サブスクリプション管理を開けませんでした。';
@@ -2957,7 +2957,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get howToAddAndroidStep3 => '「CalGo」を探し、ホーム画面の好きな位置にドラッグ＆ドロップします。';
 
   @override
-  String get heroTitle => 'カロリー記録を\nもっと手軽に';
+  String get heroTitle => '食事を撮るだけで\nカロリーがすぐわかる';
 
   @override
   String get aiScanStep1 => '料理を認識中...';
@@ -3700,4 +3700,250 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get dishTagHealthy => 'ヘルシー・低脂質';
+
+  @override
+  String get onboardingSkip => 'スキップ';
+
+  @override
+  String get goalGainWeightTitle => '増量する';
+
+  @override
+  String get basicInfoTitle => '基本情報';
+
+  @override
+  String get basicInfoSubtitle => 'あなたに最適な1日の目標カロリーを計算するために使います';
+
+  @override
+  String get targetWeightOptionalHint => '維持目標：現在の体重をキープします';
+
+  @override
+  String get caloriePlanTitle => 'あなたの1日の目標カロリー';
+
+  @override
+  String get caloriePlanSubtitle => 'ミフリン・セントジョール式と活動量から算出しました';
+
+  @override
+  String get mifflinFormulaNote => 'Mifflin-St Jeor 式';
+
+  @override
+  String get projectedTimelineTitle => '達成予定スケジュール';
+
+  @override
+  String projectedWeeksValue(int weeks) {
+    return '約$weeks週間';
+  }
+
+  @override
+  String projectedTargetDateNote(String targetWeight, String date) {
+    return '$date までに $targetWeight kg 到達見込み';
+  }
+
+  @override
+  String projectedMaintainNote(String targetWeight) {
+    return '毎週 $targetWeight kg 前後を安定して維持';
+  }
+
+  @override
+  String get firstScanStepTitle => '最初の食事をスキャンしてみよう';
+
+  @override
+  String get firstScanStepSubtitle => '食事を無料で撮るか、下のサンプル料理を選んで試せます';
+
+  @override
+  String get scanRealMealButton => '食事を撮影する';
+
+  @override
+  String get pickFromGalleryButton => 'ライブラリから選ぶ';
+
+  @override
+  String get trySampleDishLabel => '近くに料理がない場合：サンプル料理を試す';
+
+  @override
+  String mealGoalPercentBadge(int percent) {
+    return 'この食事 = 1日の目標の $percent%';
+  }
+
+  @override
+  String get firstScanContinueButton => 'すごい、次へ';
+
+  @override
+  String get sampleDishPhoBo => 'フォー・ボー (牛肉フォー)';
+
+  @override
+  String get sampleDishComTam => 'コムタム (焼き豚のせご飯)';
+
+  @override
+  String get sampleDishBanhMi => 'バインミー (ベトナムサンド)';
+
+  @override
+  String get sampleDishBunBo => 'ブンボーフエ';
+
+  @override
+  String get sampleDishBunCha => 'ブンチャー・ハノイ';
+
+  @override
+  String get sampleDishGoiCuon => 'ゴイクオン (生春巻き)';
+
+  @override
+  String get notifStepTitle => '食事の記録をお知らせ';
+
+  @override
+  String get notifStepSubtitle => '昼食と夕食のやさしい通知で、連続記録を途切れさせずに続けられます';
+
+  @override
+  String get lunchReminderLabel => '昼食リマインダー';
+
+  @override
+  String get dinnerReminderLabel => '夕食リマインダー';
+
+  @override
+  String get enableRemindersButton => 'リマインダーを有効にする';
+
+  @override
+  String get remindMeLaterButton => 'あとで';
+
+  @override
+  String get paywallHeadlineLose => 'CalGo Pro で無理なく減量を続けよう';
+
+  @override
+  String get paywallHeadlineGain => 'CalGo Pro で理想の増量・筋肉づくり';
+
+  @override
+  String get paywallHeadlineMaintain => 'CalGo Pro で理想の体型をキープしよう';
+
+  @override
+  String get paywallHeadlineDefault => 'CalGo Pro で毎日の食事管理をもっと簡単に';
+
+  @override
+  String savePercentBadge(int percent) {
+    return '$percent% お得';
+  }
+
+  @override
+  String monthlyEquivalentNote(String price) {
+    return '月額換算 $price';
+  }
+
+  @override
+  String trialOfferBadge(String period) {
+    return '$period 無料トライアル';
+  }
+
+  @override
+  String introOfferBadge(String price) {
+    return '初回限定 $price';
+  }
+
+  @override
+  String get startFreeTrialCta => '無料トライアルを始める';
+
+  @override
+  String get subscribeNowCta => '今すぐ登録する';
+
+  @override
+  String get offeringsLoadError => '価格情報を読み込めませんでした。もう一度お試しください。';
+
+  @override
+  String get retryButton => '再試行';
+
+  @override
+  String get manageSubscriptionSubtitle => 'プラン変更・復元・自動更新の解約がいつでもできます';
+
+  @override
+  String get mealRemindersSheetTitle => '食事記録のリマインダー';
+
+  @override
+  String get remindersOffLabel => 'オフ';
+
+  @override
+  String get linkAccountBannerTitle => '記録をクラウドに保存';
+
+  @override
+  String get linkAccountBannerSubtitle => 'Google または Apple でサインインして端末間で同期';
+
+  @override
+  String streakPillLabel(int days) {
+    return '$days日連続';
+  }
+
+  @override
+  String get streakSheetTitle => '連続記録ストリーク';
+
+  @override
+  String get streakSheetSubtitle => '1日1食以上記録すると連続ストリークが続きます';
+
+  @override
+  String get logMealTodayButton => '今日の食事を記録';
+
+  @override
+  String get day3SummaryTitle => '最初の3日間まとめ';
+
+  @override
+  String get day7SummaryTitle => '最初の7日間まとめ';
+
+  @override
+  String get summaryMealsLoggedLabel => '記録した食事';
+
+  @override
+  String summaryMealsLoggedValue(int meals, int days, int totalDays) {
+    return '$meals食（$days/$totalDays日）';
+  }
+
+  @override
+  String get summaryAvgCaloriesLabel => '平均kcal / 目標';
+
+  @override
+  String summaryAvgCaloriesValue(int avg, int target) {
+    return '$avg / $target kcal';
+  }
+
+  @override
+  String get summaryOnTrackMessage => '順調なペースです！目標カロリーをしっかり守れています。';
+
+  @override
+  String get summaryKeepGoingMessage => '毎日食事を記録し続けることで、より正確なアドバイスが届きます。';
+
+  @override
+  String get portionSizeLabel => 'ポーションサイズ';
+
+  @override
+  String get portionHalf => '0.5倍';
+
+  @override
+  String get portionSmall => '0.75倍';
+
+  @override
+  String get portionRegular => '1倍 標準';
+
+  @override
+  String get portionLarge => '1.5倍 大盛';
+
+  @override
+  String get portionDouble => '2倍';
+
+  @override
+  String get editDishNameButton => '料理名を編集';
+
+  @override
+  String get lowConfidenceTitle => '判定が不確かです — どの料理ですか？';
+
+  @override
+  String get lowConfidenceSubtitle => '下の候補3つから最も近いものを選んでください：';
+
+  @override
+  String get chooseOtherDishName => '別の料理名を入力';
+
+  @override
+  String get legalConsentPrefix => '私は16歳以上であり、';
+
+  @override
+  String get legalConsentAnd => 'および';
+
+  @override
+  String get legalConsentSuffix =>
+      '（健康・体格などの要配慮個人情報の処理およびサービス運営のための国外移転を含む）に同意します。';
+
+  @override
+  String get legalConsentRequired =>
+      '続行する前に、利用規約およびプライバシーポリシーへの同意にチェックを入れてください。';
 }

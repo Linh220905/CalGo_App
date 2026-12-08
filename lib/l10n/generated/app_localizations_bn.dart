@@ -1752,7 +1752,7 @@ class AppLocalizationsBn extends AppLocalizations {
   }
 
   @override
-  String get manageSubscription => 'সাবস্ক্রিপশন...( S)';
+  String get manageSubscription => 'সাবস্ক্রিপশন পরিচালনা করুন';
 
   @override
   String get manageSubscriptionFailed => 'চলচ্চিত্র ও গান চালানো হোক';
@@ -3093,7 +3093,7 @@ class AppLocalizationsBn extends AppLocalizations {
       'CalGo খুঁজে নিয়ে উইজেটটি টেনে এনে স্ক্রিনে বসান।';
 
   @override
-  String get heroTitle => 'ক্যালোরি ট্র্যাকিং\nএখন আরও সহজ';
+  String get heroTitle => 'খাবারের ছবি তুলুন,\nসাথে সাথে ক্যালোরি জানুন';
 
   @override
   String get aiScanStep1 => 'খাবার শনাক্ত করা হচ্ছে...';
@@ -3874,4 +3874,266 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get dishTagHealthy => 'স্বাস্থ্যকর ও কম ফ্যাট';
+
+  @override
+  String get onboardingSkip => 'এড়িয়ে যান';
+
+  @override
+  String get goalGainWeightTitle => 'ওজন বাড়ান';
+
+  @override
+  String get basicInfoTitle => 'আপনার মৌলিক তথ্য';
+
+  @override
+  String get basicInfoSubtitle =>
+      'যাতে CalGo আপনার শরীরের জন্য সঠিক দৈনিক ক্যালোরি হিসাব করতে পারে';
+
+  @override
+  String get targetWeightOptionalHint =>
+      'ধরে রাখার লক্ষ্য: বর্তমান ওজন বজায় রাখুন';
+
+  @override
+  String get caloriePlanTitle => 'আপনার দৈনিক ক্যালোরি পরিকল্পনা';
+
+  @override
+  String get caloriePlanSubtitle =>
+      'Mifflin-St Jeor সূত্র ও আপনার অ্যাক্টিভিটি লেভেল অনুযায়ী হিসাব করা';
+
+  @override
+  String get mifflinFormulaNote => 'Mifflin-St Jeor সূত্র';
+
+  @override
+  String get projectedTimelineTitle => 'সম্ভাব্য সময়সীমা';
+
+  @override
+  String projectedWeeksValue(int weeks) {
+    return 'প্রায় $weeks সপ্তাহ';
+  }
+
+  @override
+  String projectedTargetDateNote(String targetWeight, String date) {
+    return '$date-এর মধ্যে $targetWeight কেজি অর্জনের সম্ভাবনা';
+  }
+
+  @override
+  String projectedMaintainNote(String targetWeight) {
+    return 'প্রতি সপ্তাহে প্রায় $targetWeight কেজির আশেপাশে স্থির থাকুন';
+  }
+
+  @override
+  String get firstScanStepTitle => 'এখনই আপনার প্রথম খাবার স্ক্যান করুন';
+
+  @override
+  String get firstScanStepSubtitle =>
+      'বিনামূল্যে খাবারের ছবি তুলুন বা নিচের নমুনা খাবার বেছে নিন';
+
+  @override
+  String get scanRealMealButton => 'খাবারের ছবি তুলুন';
+
+  @override
+  String get pickFromGalleryButton => 'গ্যালারি থেকে বাছুন';
+
+  @override
+  String get trySampleDishLabel =>
+      'কাছে খাবার নেই? একটি নমুনা ভিয়েতনামী খাবার পরীক্ষা করুন:';
+
+  @override
+  String mealGoalPercentBadge(int percent) {
+    return 'এই খাবার = আপনার দৈনিক লক্ষ্যের $percent%';
+  }
+
+  @override
+  String get firstScanContinueButton => 'দারুণ, এগিয়ে যান';
+
+  @override
+  String get sampleDishPhoBo => 'বিফ ফো (Phở bò)';
+
+  @override
+  String get sampleDishComTam => 'কম তাম (গ্রিল্ড পর্ক রাইস)';
+
+  @override
+  String get sampleDishBanhMi => 'বান মি মাংস স্যান্ডউইচ';
+
+  @override
+  String get sampleDishBunBo => 'বুন বো হুয়ে';
+
+  @override
+  String get sampleDishBunCha => 'বুন চা হ্যানয়';
+
+  @override
+  String get sampleDishGoiCuon => 'গোই কুওন (স্প্রিং রোল)';
+
+  @override
+  String get notifStepTitle => 'খাবার লগ করতে মনে করিয়ে দিন';
+
+  @override
+  String get notifStepSubtitle =>
+      'দুপুর ও রাতের খাবারের হালকা রিমাইন্ডার আপনাকে ধারাবাহিক থাকতে সাহায্য করবে';
+
+  @override
+  String get lunchReminderLabel => 'দুপুরের খাবারের রিমাইন্ডার';
+
+  @override
+  String get dinnerReminderLabel => 'রাতের খাবারের রিমাইন্ডার';
+
+  @override
+  String get enableRemindersButton => 'রিমাইন্ডার চালু করুন';
+
+  @override
+  String get remindMeLaterButton => 'পরে করব';
+
+  @override
+  String get paywallHeadlineLose => 'CalGo Pro-এর সাথে টেকসইভাবে ওজন কমান';
+
+  @override
+  String get paywallHeadlineGain =>
+      'CalGo Pro-এর সাথে সঠিকভাবে ওজন ও পেশী বাড়ান';
+
+  @override
+  String get paywallHeadlineMaintain =>
+      'CalGo Pro-এর সাথে ভারসাম্য ও ফিটনেস ধরে রাখুন';
+
+  @override
+  String get paywallHeadlineDefault =>
+      'CalGo Pro দিয়ে সহজে প্রতিটি খাবার ট্র্যাক করুন';
+
+  @override
+  String savePercentBadge(int percent) {
+    return '$percent% সাশ্রয়';
+  }
+
+  @override
+  String monthlyEquivalentNote(String price) {
+    return 'মাত্র $price/মাস';
+  }
+
+  @override
+  String trialOfferBadge(String period) {
+    return '$period ফ্রি ট্রায়াল';
+  }
+
+  @override
+  String introOfferBadge(String price) {
+    return 'শুরুর অফার $price';
+  }
+
+  @override
+  String get startFreeTrialCta => 'ফ্রি ট্রায়াল শুরু করুন';
+
+  @override
+  String get subscribeNowCta => 'এখনই সাবস্ক্রাইব করুন';
+
+  @override
+  String get offeringsLoadError =>
+      'স্টোরের মূল্য লোড করা যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।';
+
+  @override
+  String get retryButton => 'আবার চেষ্টা করুন';
+
+  @override
+  String get manageSubscriptionSubtitle =>
+      'যেকোনো সময় প্ল্যান পরিবর্তন, রিস্টোর বা বাতিল করুন';
+
+  @override
+  String get mealRemindersSheetTitle => 'খাবার লগ করার রিমাইন্ডার';
+
+  @override
+  String get remindersOffLabel => 'বন্ধ';
+
+  @override
+  String get linkAccountBannerTitle => 'ক্লাউডে আপনার তথ্য সংরক্ষণ করুন';
+
+  @override
+  String get linkAccountBannerSubtitle =>
+      'ডিভাইস জুড়ে সিঙ্ক করতে Google বা Apple দিয়ে সাইন ইন করুন';
+
+  @override
+  String streakPillLabel(int days) {
+    return '$days দিন';
+  }
+
+  @override
+  String get streakSheetTitle => 'খাবার লগিং স্ট্রিক';
+
+  @override
+  String get streakSheetSubtitle =>
+      'স্ট্রিক ধরে রাখতে প্রতিদিন কমপক্ষে ১টি খাবার লগ করুন';
+
+  @override
+  String get logMealTodayButton => 'আজকের খাবার লগ করুন';
+
+  @override
+  String get day3SummaryTitle => 'প্রথম ৩ দিনের সারসংক্ষেপ';
+
+  @override
+  String get day7SummaryTitle => 'প্রথম ৭ দিনের সারসংক্ষেপ';
+
+  @override
+  String get summaryMealsLoggedLabel => 'লগ করা খাবার';
+
+  @override
+  String summaryMealsLoggedValue(int meals, int days, int totalDays) {
+    return '$mealsটি খাবার ($days/$totalDays দিন)';
+  }
+
+  @override
+  String get summaryAvgCaloriesLabel => 'গড় ক্যালোরি / লক্ষ্য';
+
+  @override
+  String summaryAvgCaloriesValue(int avg, int target) {
+    return '$avg / $target ক্যালোরি';
+  }
+
+  @override
+  String get summaryOnTrackMessage =>
+      'দারুণ ছন্দ! আপনি আপনার ক্যালোরি লক্ষ্যের সাথেই আছেন।';
+
+  @override
+  String get summaryKeepGoingMessage =>
+      'আরো সঠিক পরামর্শ পেতে প্রতিদিন খাবার লগ করতে থাকুন।';
+
+  @override
+  String get portionSizeLabel => 'খাবারের পরিমাণ';
+
+  @override
+  String get portionHalf => '0.5x';
+
+  @override
+  String get portionSmall => '0.75x';
+
+  @override
+  String get portionRegular => '1x সাধারণ';
+
+  @override
+  String get portionLarge => '1.5x বড়';
+
+  @override
+  String get portionDouble => '2x';
+
+  @override
+  String get editDishNameButton => 'খাবারের নাম সম্পাদনা';
+
+  @override
+  String get lowConfidenceTitle => 'নিশ্চিত হওয়া যায়নি — এটি কোন খাবার?';
+
+  @override
+  String get lowConfidenceSubtitle =>
+      'নিচের সেরা ৩টি পরামর্শ থেকে সঠিকটি বেছে নিন:';
+
+  @override
+  String get chooseOtherDishName => 'অন্য খাবারের নাম লিখুন';
+
+  @override
+  String get legalConsentPrefix => 'আমার বয়স কমপক্ষে ১৬ বছর এবং আমি সম্মত';
+
+  @override
+  String get legalConsentAnd => 'এবং';
+
+  @override
+  String get legalConsentSuffix =>
+      '(সংবেদনশীল স্বাস্থ্য/শারীরিক ডেটা প্রক্রিয়াকরণ এবং পরিষেবা পরিচালনার জন্য আন্তর্জাতিক স্থানান্তরসহ)।';
+
+  @override
+  String get legalConsentRequired =>
+      'চালিয়ে যাওয়ার আগে শর্তাবলী ও গোপনীয়তা নীতিতে সম্মত হতে বক্সে টিক দিন।';
 }

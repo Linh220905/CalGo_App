@@ -5,6 +5,7 @@ import 'package:provider/provider.dart';
 import '../../providers/auth_provider.dart';
 import '../../providers/onboarding_provider.dart';
 import '../../providers/payment_provider.dart';
+import '../../widgets/legal_consent_checkbox.dart';
 import '../../widgets/social_auth_button.dart';
 import '../../widgets/language_selector.dart';
 import '../../providers/app_settings_provider.dart';
@@ -19,6 +20,14 @@ class LoginScreen extends StatefulWidget {
 class _LoginScreenState extends State<LoginScreen> {
   int _logoTapCount = 0;
   DateTime? _lastLogoTap;
+  bool _consentAccepted = false;
+  bool _consentError = false;
+
+  bool _ensureConsentAccepted(bool requiresConsent) {
+    if (!requiresConsent || _consentAccepted) return true;
+    setState(() => _consentError = true);
+    return false;
+  }
 
   void _onLogoTap(BuildContext context) {
     final now = DateTime.now();
@@ -170,7 +179,9 @@ class _LoginScreenState extends State<LoginScreen> {
   @override
   Widget build(BuildContext context) {
     final auth = context.watch<AuthProvider>();
-    final s = context.watch<AppSettingsProvider>().strings;
+    final settings = context.watch<AppSettingsProvider>();
+    final s = settings.strings;
+    final requiresVnConsent = settings.languageCode == 'vi';
 
     return Scaffold(
       backgroundColor: const Color(0xFFFAFAFB),
@@ -252,12 +263,26 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
               ),
 
+              // Explicit Legal Consent Checkbox (Vietnam only)
+              if (requiresVnConsent) ...[
+                LegalConsentCheckbox(
+                  checked: _consentAccepted,
+                  showError: _consentError,
+                  onToggle: () => setState(() {
+                    _consentAccepted = !_consentAccepted;
+                    if (_consentAccepted) _consentError = false;
+                  }),
+                ),
+                const SizedBox(height: 12),
+              ],
+
               // Auth Buttons
               SocialAuthButton(
                 type: SocialAuthType.google,
                 label: s.loginGoogle,
                 isLoading: auth.googleLoading,
                 onTap: () async {
+                  if (!_ensureConsentAccepted(requiresVnConsent)) return;
                   final authProvider = context.read<AuthProvider>();
                   final success = await authProvider.signInWithGoogle();
                   if (success && context.mounted) {
@@ -280,6 +305,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 label: s.loginApple,
                 isLoading: auth.appleLoading,
                 onTap: () async {
+                  if (!_ensureConsentAccepted(requiresVnConsent)) return;
                   final authProvider = context.read<AuthProvider>();
                   final success = await authProvider.signInWithApple();
                   if (success && context.mounted) {

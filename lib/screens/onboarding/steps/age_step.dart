@@ -13,6 +13,7 @@ class AgeStep extends StatelessWidget {
     final age = provider.data.age ?? 25;
     final settings = context.watch<AppSettingsProvider>();
     final s = settings.strings;
+    final minAge = settings.languageCode == 'vi' ? 16 : 13;
 
     return Scaffold(
       backgroundColor: const Color(0xFFFFFFFF),
@@ -48,13 +49,13 @@ class AgeStep extends StatelessWidget {
                     ),
                     const SizedBox(height: 32),
 
-                    // Vertical Number Wheel Picker
+                    // Vertical Number Wheel Picker (16+ for Vietnam, 13+ internationally)
                     SizedBox(
                       height: 220,
                       child: NumberWheelPicker(
-                        min: 10,
+                        min: minAge,
                         max: 95,
-                        initialValue: age,
+                        initialValue: age < minAge ? 25 : age,
                         suffix: '',
                         onChanged: (v) {
                           context.read<OnboardingProvider>().setAge(v);

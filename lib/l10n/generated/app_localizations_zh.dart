@@ -2938,7 +2938,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get howToAddAndroidStep3 => '找到 CalGo，长按并拖动小组件至桌面合适位置。';
 
   @override
-  String get heroTitle => '轻松记录\n每一餐卡路里';
+  String get heroTitle => '拍一张食物照片，\n立即了解热量';
 
   @override
   String get aiScanStep1 => '正在识别美食...';
@@ -3680,4 +3680,248 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get dishTagHealthy => '健康低脂';
+
+  @override
+  String get onboardingSkip => '跳过';
+
+  @override
+  String get goalGainWeightTitle => '增重';
+
+  @override
+  String get basicInfoTitle => '基本信息';
+
+  @override
+  String get basicInfoSubtitle => '以便 CalGo 为你计算精准的每日热量目标';
+
+  @override
+  String get targetWeightOptionalHint => '维持目标：保持当前体重';
+
+  @override
+  String get caloriePlanTitle => '你的每日热量计划';
+
+  @override
+  String get caloriePlanSubtitle => '根据 Mifflin-St Jeor 公式与你的活动水平计算';
+
+  @override
+  String get mifflinFormulaNote => 'Mifflin-St Jeor 公式';
+
+  @override
+  String get projectedTimelineTitle => '预计达成周期';
+
+  @override
+  String projectedWeeksValue(int weeks) {
+    return '约 $weeks 周';
+  }
+
+  @override
+  String projectedTargetDateNote(String targetWeight, String date) {
+    return '预计在 $date 达到 $targetWeight kg';
+  }
+
+  @override
+  String projectedMaintainNote(String targetWeight) {
+    return '每周稳定保持在 $targetWeight kg 左右';
+  }
+
+  @override
+  String get firstScanStepTitle => '立即体验第一次拍照识餐';
+
+  @override
+  String get firstScanStepSubtitle => '免费拍下你的餐食，或选择下方示例菜品立即体验';
+
+  @override
+  String get scanRealMealButton => '立即拍照识餐';
+
+  @override
+  String get pickFromGalleryButton => '从相册选择';
+
+  @override
+  String get trySampleDishLabel => '手边没有食物？选一道示例菜品体验：';
+
+  @override
+  String mealGoalPercentBadge(int percent) {
+    return '这一餐 = 每日目标的 $percent%';
+  }
+
+  @override
+  String get firstScanContinueButton => '太棒了，继续';
+
+  @override
+  String get sampleDishPhoBo => '顺化牛肉河粉 (Phở bò)';
+
+  @override
+  String get sampleDishComTam => '烤猪排碎米饭 (Cơm tấm)';
+
+  @override
+  String get sampleDishBanhMi => '越式法棍三明治 (Bánh mì)';
+
+  @override
+  String get sampleDishBunBo => '顺化牛肉米线 (Bún bò Huế)';
+
+  @override
+  String get sampleDishBunCha => '河内烤肉米线 (Bún chả)';
+
+  @override
+  String get sampleDishGoiCuon => '鲜虾猪肉春卷 (Gỏi cuốn)';
+
+  @override
+  String get notifStepTitle => '提醒你记录每日三餐';
+
+  @override
+  String get notifStepSubtitle => '午餐和晚餐温和提醒，帮你保持连续打卡并按时达成目标';
+
+  @override
+  String get lunchReminderLabel => '午餐提醒';
+
+  @override
+  String get dinnerReminderLabel => '晚餐提醒';
+
+  @override
+  String get enableRemindersButton => '开启提醒';
+
+  @override
+  String get remindMeLaterButton => '以后再说';
+
+  @override
+  String get paywallHeadlineLose => '用 CalGo Pro 科学可持续地减重';
+
+  @override
+  String get paywallHeadlineGain => '用 CalGo Pro 精准增重增肌';
+
+  @override
+  String get paywallHeadlineMaintain => '用 CalGo Pro 轻松保持理想身材';
+
+  @override
+  String get paywallHeadlineDefault => '用 CalGo Pro 轻松追踪每一餐热量';
+
+  @override
+  String savePercentBadge(int percent) {
+    return '省 $percent%';
+  }
+
+  @override
+  String monthlyEquivalentNote(String price) {
+    return '低至 $price/月';
+  }
+
+  @override
+  String trialOfferBadge(String period) {
+    return '$period 免费试用';
+  }
+
+  @override
+  String introOfferBadge(String price) {
+    return '首期特惠 $price';
+  }
+
+  @override
+  String get startFreeTrialCta => '开始免费试用';
+
+  @override
+  String get subscribeNowCta => '立即订阅';
+
+  @override
+  String get offeringsLoadError => '暂时无法加载商店价格，请重试。';
+
+  @override
+  String get retryButton => '重试';
+
+  @override
+  String get manageSubscriptionSubtitle => '随时切换方案、恢复购买或取消自动续费';
+
+  @override
+  String get mealRemindersSheetTitle => '用餐记录提醒';
+
+  @override
+  String get remindersOffLabel => '已关闭';
+
+  @override
+  String get linkAccountBannerTitle => '将记录备份到云端';
+
+  @override
+  String get linkAccountBannerSubtitle => '使用 Google 或 Apple 登录以跨设备同步';
+
+  @override
+  String streakPillLabel(int days) {
+    return '连记 $days 天';
+  }
+
+  @override
+  String get streakSheetTitle => '连续记录打卡';
+
+  @override
+  String get streakSheetSubtitle => '每天记录至少 1 餐即可延续连续打卡';
+
+  @override
+  String get logMealTodayButton => '记录今天的一餐';
+
+  @override
+  String get day3SummaryTitle => '前 3 天总结';
+
+  @override
+  String get day7SummaryTitle => '首周 7 天总结';
+
+  @override
+  String get summaryMealsLoggedLabel => '已记录餐数';
+
+  @override
+  String summaryMealsLoggedValue(int meals, int days, int totalDays) {
+    return '$meals 餐（$days/$totalDays 天）';
+  }
+
+  @override
+  String get summaryAvgCaloriesLabel => '日均热量 / 目标';
+
+  @override
+  String summaryAvgCaloriesValue(int avg, int target) {
+    return '$avg / $target 千卡';
+  }
+
+  @override
+  String get summaryOnTrackMessage => '节奏很棒！你正稳步紧跟每日热量目标。';
+
+  @override
+  String get summaryKeepGoingMessage => '继续每日记录餐食，CalGo 会为你提供更精准的建议。';
+
+  @override
+  String get portionSizeLabel => '份量大小';
+
+  @override
+  String get portionHalf => '0.5倍';
+
+  @override
+  String get portionSmall => '0.75倍';
+
+  @override
+  String get portionRegular => '1x 标准份';
+
+  @override
+  String get portionLarge => '1.5x 大份';
+
+  @override
+  String get portionDouble => '2倍';
+
+  @override
+  String get editDishNameButton => '修改菜名';
+
+  @override
+  String get lowConfidenceTitle => '识别不太确定 — 请确认这道菜：';
+
+  @override
+  String get lowConfidenceSubtitle => '从下方前 3 个匹配项中选择最准确的一项：';
+
+  @override
+  String get chooseOtherDishName => '输入其他菜名';
+
+  @override
+  String get legalConsentPrefix => '我已年满16周岁，并同意';
+
+  @override
+  String get legalConsentAnd => '和';
+
+  @override
+  String get legalConsentSuffix => '（包括处理敏感健康/身体数据及为提供服务进行的跨境数据传输）。';
+
+  @override
+  String get legalConsentRequired => '请先勾选同意服务条款与隐私政策后再继续。';
 }

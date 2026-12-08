@@ -1533,7 +1533,7 @@
   "howToAddAndroidStep1": "Touch & hold an empty area on your Home Screen.",
   "howToAddAndroidStep2": "Tap Widgets in the menu that pops up.",
   "howToAddAndroidStep3": "Find CalGo, drag and drop the widget onto your screen.",
-  "heroTitle": "Calorie tracking\nmade easy",
+  "heroTitle": "Snap a meal photo,\nknow calories instantly",
   "aiScanStep1": "Identifying food...",
   "aiScanStep2": "Food detected",
   "aiScanStep3": "Analyzing ingredients...",
@@ -1920,5 +1920,168 @@
   "dishTagEnergetic": "Energy boost",
   "dishTagLight": "Light & easy",
   "dishTagBalanced": "Rich & balanced",
-  "dishTagHealthy": "Healthy & lean"
+  "dishTagHealthy": "Healthy & lean",
+  "onboardingSkip": "Skip",
+  "goalGainWeightTitle": "Gain weight",
+  "basicInfoTitle": "Your basic info",
+  "basicInfoSubtitle": "So CalGo can personalize your daily calorie target",
+  "targetWeightOptionalHint": "Maintain goal: keep your current weight",
+  "caloriePlanTitle": "Your daily calorie plan",
+  "caloriePlanSubtitle": "Calculated with Mifflin-St Jeor and your activity level",
+  "mifflinFormulaNote": "Mifflin-St Jeor formula",
+  "projectedTimelineTitle": "Projected timeline",
+  "projectedWeeksValue": "About {weeks} weeks",
+  "@projectedWeeksValue": {
+    "placeholders": {
+      "weeks": {
+        "type": "int"
+      }
+    }
+  },
+  "projectedTargetDateNote": "Projected to reach {targetWeight} kg by {date}",
+  "@projectedTargetDateNote": {
+    "placeholders": {
+      "targetWeight": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "projectedMaintainNote": "Stay steady around {targetWeight} kg every week",
+  "@projectedMaintainNote": {
+    "placeholders": {
+      "targetWeight": {
+        "type": "String"
+      }
+    }
+  },
+  "firstScanStepTitle": "Try your first meal scan right now",
+  "firstScanStepSubtitle": "Snap your meal for free or tap a sample Vietnamese dish below",
+  "scanRealMealButton": "Take a meal photo",
+  "pickFromGalleryButton": "Pick from gallery",
+  "trySampleDishLabel": "No food nearby? Try a sample Vietnamese dish:",
+  "mealGoalPercentBadge": "This meal = {percent}% of your daily goal",
+  "@mealGoalPercentBadge": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "firstScanContinueButton": "Awesome, continue",
+  "sampleDishPhoBo": "Phở bò (Beef Pho)",
+  "sampleDishComTam": "Cơm tấm (Grilled Pork Rice)",
+  "sampleDishBanhMi": "Bánh mì thịt",
+  "sampleDishBunBo": "Bún bò Huế",
+  "sampleDishBunCha": "Bún chả Hà Nội",
+  "sampleDishGoiCuon": "Gỏi cuốn (Fresh Spring Rolls)",
+  "notifStepTitle": "Remind you to log meals",
+  "notifStepSubtitle": "Get gentle lunch and dinner nudges so you keep your streak and hit your target on time",
+  "lunchReminderLabel": "Lunch reminder",
+  "dinnerReminderLabel": "Dinner reminder",
+  "enableRemindersButton": "Enable meal reminders",
+  "remindMeLaterButton": "Maybe later",
+  "paywallHeadlineLose": "Lose weight sustainably with CalGo Pro",
+  "paywallHeadlineGain": "Gain weight & muscle on target with CalGo Pro",
+  "paywallHeadlineMaintain": "Stay balanced & maintain your shape with CalGo Pro",
+  "paywallHeadlineDefault": "Track every Vietnamese meal effortlessly with CalGo Pro",
+  "savePercentBadge": "Save {percent}%",
+  "@savePercentBadge": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "monthlyEquivalentNote": "Only {price}/month",
+  "@monthlyEquivalentNote": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "trialOfferBadge": "{period} free trial",
+  "@trialOfferBadge": {
+    "placeholders": {
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "introOfferBadge": "Intro offer {price}",
+  "@introOfferBadge": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "startFreeTrialCta": "Start free trial",
+  "subscribeNowCta": "Subscribe now",
+  "offeringsLoadError": "Unable to load store prices. Please try again.",
+  "retryButton": "Retry",
+  "manageSubscriptionSubtitle": "Change plan, restore or cancel renewal anytime",
+  "mealRemindersSheetTitle": "Meal log reminders",
+  "remindersOffLabel": "Off",
+  "linkAccountBannerTitle": "Save your progress to the cloud",
+  "linkAccountBannerSubtitle": "Sign in with Google or Apple to sync across devices",
+  "streakPillLabel": "{days}d streak",
+  "@streakPillLabel": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "streakSheetTitle": "Meal logging streak",
+  "streakSheetSubtitle": "Log at least 1 meal per day to keep your streak alive",
+  "logMealTodayButton": "Log a meal today",
+  "day3SummaryTitle": "Your first 3-day recap",
+  "day7SummaryTitle": "Your first 7-day recap",
+  "summaryMealsLoggedLabel": "Meals logged",
+  "summaryMealsLoggedValue": "{meals} meals ({days}/{totalDays} days)",
+  "@summaryMealsLoggedValue": {
+    "placeholders": {
+      "meals": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      },
+      "totalDays": {
+        "type": "int"
+      }
+    }
+  },
+  "summaryAvgCaloriesLabel": "Avg kcal vs Goal",
+  "summaryAvgCaloriesValue": "{avg} / {target} kcal",
+  "@summaryAvgCaloriesValue": {
+    "placeholders": {
+      "avg": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "summaryOnTrackMessage": "Great rhythm! You're staying right on track with your calorie goal.",
+  "summaryKeepGoingMessage": "Keep logging meals daily so CalGo can fine-tune your progress.",
+  "portionSizeLabel": "Portion size",
+  "portionHalf": "0.5x",
+  "portionSmall": "0.75x",
+  "portionRegular": "1x Regular",
+  "portionLarge": "1.5x Large",
+  "portionDouble": "2x",
+  "editDishNameButton": "Edit dish name",
+  "lowConfidenceTitle": "Low confidence — which dish is this?",
+  "lowConfidenceSubtitle": "Pick the closest match from the top 3 suggestions below:",
+  "chooseOtherDishName": "Enter another dish name",
+  "legalConsentPrefix": "I am at least 16 years old and agree to the",
+  "legalConsentAnd": "and",
+  "legalConsentSuffix": "(including processing of sensitive health/body data and cross-border service infrastructure).",
+  "legalConsentRequired": "Please check the box to agree to the Terms & Privacy Policy before continuing."
 }

@@ -816,7 +816,7 @@
       }
     }
   },
-  "manageSubscription": "Abonnement verwalten",
+  "manageSubscription": "Abo verwalten",
   "manageSubscriptionFailed": "Abonnementverwaltung konnte nicht geöffnet werden.",
   "scanCreditsExhausted": "Du hast kein Scan-Guthaben mehr.",
   "scanSpamDetectedTitle": "Ungewöhnliche Aktivität erkannt",
@@ -1533,7 +1533,7 @@
   "howToAddAndroidStep1": "Halte einen leeren Bereich auf dem Startbildschirm gedrückt.",
   "howToAddAndroidStep2": "Tippe im angezeigten Menü auf Widgets.",
   "howToAddAndroidStep3": "Suche CalGo und ziehe das Widget auf deinen Bildschirm.",
-  "heroTitle": "Kalorien erfassen\nleicht gemacht",
+  "heroTitle": "Mahlzeit fotografieren,\nKalorien sofort wissen",
   "aiScanStep1": "Essen wird erkannt …",
   "aiScanStep2": "Essen erkannt",
   "aiScanStep3": "Zutaten werden analysiert …",
@@ -1920,5 +1920,168 @@
   "dishTagEnergetic": "Energielieferant",
   "dishTagLight": "Leicht & bekömmlich",
   "dishTagBalanced": "Herzhaft & ausgewogen",
-  "dishTagHealthy": "Gesund & fettarm"
+  "dishTagHealthy": "Gesund & fettarm",
+  "onboardingSkip": "Überspringen",
+  "goalGainWeightTitle": "Zunehmen",
+  "basicInfoTitle": "Deine Basisdaten",
+  "basicInfoSubtitle": "Damit CalGo dein persönliches Tageskalorienziel berechnen kann",
+  "targetWeightOptionalHint": "Ziel Halten: aktuelles Gewicht beibehalten",
+  "caloriePlanTitle": "Dein täglicher Kalorienplan",
+  "caloriePlanSubtitle": "Berechnet nach der Mifflin-St-Jeor-Formel und deinem Aktivitätslevel",
+  "mifflinFormulaNote": "Mifflin-St-Jeor-Formel",
+  "projectedTimelineTitle": "Voraussichtlicher Zeitplan",
+  "projectedWeeksValue": "Etwa {weeks} Wochen",
+  "@projectedWeeksValue": {
+    "placeholders": {
+      "weeks": {
+        "type": "int"
+      }
+    }
+  },
+  "projectedTargetDateNote": "Voraussichtlich {targetWeight} kg erreicht am {date}",
+  "@projectedTargetDateNote": {
+    "placeholders": {
+      "targetWeight": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "projectedMaintainNote": "Stabil bei rund {targetWeight} kg pro Woche bleiben",
+  "@projectedMaintainNote": {
+    "placeholders": {
+      "targetWeight": {
+        "type": "String"
+      }
+    }
+  },
+  "firstScanStepTitle": "Scanne jetzt deine erste Mahlzeit",
+  "firstScanStepSubtitle": "Fotografiere dein Essen kostenlos oder wähle unten ein vietnamesisches Beispielgericht",
+  "scanRealMealButton": "Foto aufnehmen",
+  "pickFromGalleryButton": "Aus Galerie wählen",
+  "trySampleDishLabel": "Kein Essen zur Hand? Teste ein vietnamesisches Beispielgericht:",
+  "mealGoalPercentBadge": "Diese Mahlzeit = {percent} % deines Tagesziels",
+  "@mealGoalPercentBadge": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "firstScanContinueButton": "Super, weiter",
+  "sampleDishPhoBo": "Phở bò (Rindfleisch-Pho)",
+  "sampleDishComTam": "Cơm tấm (Bruchreis mit gegrilltem Schweinekotelett)",
+  "sampleDishBanhMi": "Bánh mì (Vietnamesisches Baguette)",
+  "sampleDishBunBo": "Bún bò Huế (Rindfleisch-Nudelsuppe)",
+  "sampleDishBunCha": "Bún chả Hà Nội",
+  "sampleDishGoiCuon": "Gỏi cuốn (Sommerrollen)",
+  "notifStepTitle": "Erinnerung ans Mahlzeiten-Tracking",
+  "notifStepSubtitle": "Sanfte Mittags- und Abend-Erinnerungen helfen dir, deine Serie zu halten und dein Ziel zu erreichen",
+  "lunchReminderLabel": "Mittags-Erinnerung",
+  "dinnerReminderLabel": "Abend-Erinnerung",
+  "enableRemindersButton": "Erinnerungen aktivieren",
+  "remindMeLaterButton": "Später",
+  "paywallHeadlineLose": "Nachhaltig abnehmen mit CalGo Pro",
+  "paywallHeadlineGain": "Gezielt zunehmen & Muskeln aufbauen mit CalGo Pro",
+  "paywallHeadlineMaintain": "Gewicht entspannt halten mit CalGo Pro",
+  "paywallHeadlineDefault": "Jede Mahlzeit mühelos tracken mit CalGo Pro",
+  "savePercentBadge": "{percent}% sparen",
+  "@savePercentBadge": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "monthlyEquivalentNote": "Nur {price}/Monat",
+  "@monthlyEquivalentNote": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "trialOfferBadge": "{period} kostenlos testen",
+  "@trialOfferBadge": {
+    "placeholders": {
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "introOfferBadge": "Einführungsangebot {price}",
+  "@introOfferBadge": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "startFreeTrialCta": "Kostenlos testen",
+  "subscribeNowCta": "Jetzt abonnieren",
+  "offeringsLoadError": "Store-Preise konnten nicht geladen werden. Bitte erneut versuchen.",
+  "retryButton": "Erneut versuchen",
+  "manageSubscriptionSubtitle": "Tarif wechseln, wiederherstellen oder jederzeit kündigen",
+  "mealRemindersSheetTitle": "Mahlzeiten-Erinnerungen",
+  "remindersOffLabel": "Aus",
+  "linkAccountBannerTitle": "Fortschritt in der Cloud sichern",
+  "linkAccountBannerSubtitle": "Mit Google oder Apple anmelden, um geräteübergreifend zu synchronisieren",
+  "streakPillLabel": "{days}T Serie",
+  "@streakPillLabel": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "streakSheetTitle": "Deine Mahlzeiten-Serie",
+  "streakSheetSubtitle": "Erfasse mindestens 1 Mahlzeit pro Tag, um deine Serie zu halten",
+  "logMealTodayButton": "Mahlzeit heute erfassen",
+  "day3SummaryTitle": "Dein 3-Tage-Rückblick",
+  "day7SummaryTitle": "Dein 7-Tage-Rückblick",
+  "summaryMealsLoggedLabel": "Erfasste Mahlzeiten",
+  "summaryMealsLoggedValue": "{meals} Mahlzeiten ({days}/{totalDays} Tage)",
+  "@summaryMealsLoggedValue": {
+    "placeholders": {
+      "meals": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      },
+      "totalDays": {
+        "type": "int"
+      }
+    }
+  },
+  "summaryAvgCaloriesLabel": "Ø kcal vs. Ziel",
+  "summaryAvgCaloriesValue": "{avg} / {target} kcal",
+  "@summaryAvgCaloriesValue": {
+    "placeholders": {
+      "avg": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "summaryOnTrackMessage": "Starker Rhythmus! Du bleibst genau auf Kurs bei deinem Kalorienziel.",
+  "summaryKeepGoingMessage": "Erfasse weiter täglich Mahlzeiten, damit CalGo deine Tipps verfeinern kann.",
+  "portionSizeLabel": "Portionsgröße",
+  "portionHalf": "0,5x",
+  "portionSmall": "0,75x",
+  "portionRegular": "1x Normal",
+  "portionLarge": "1,5x Groß",
+  "portionDouble": "2x",
+  "editDishNameButton": "Gerichtnamen ändern",
+  "lowConfidenceTitle": "Unsichere Erkennung — welches Gericht ist das?",
+  "lowConfidenceSubtitle": "Wähle den besten Treffer aus den Top-3-Vorschlägen:",
+  "chooseOtherDishName": "Anderen Gerichtnamen eingeben",
+  "legalConsentPrefix": "Ich bin mindestens 16 Jahre alt und stimme den",
+  "legalConsentAnd": "und der",
+  "legalConsentSuffix": "zu (einschließlich der Verarbeitung sensibler Gesundheits-/Körperdaten und internationaler Infrastruktur).",
+  "legalConsentRequired": "Bitte stimmen Sie den Nutzungsbedingungen und der Datenschutzerklärung zu, um fortzufahren."
 }

@@ -5610,7 +5610,7 @@ abstract class AppLocalizations {
   /// No description provided for @heroTitle.
   ///
   /// In en, this message translates to:
-  /// **'Calorie tracking\nmade easy'**
+  /// **'Snap a meal photo,\nknow calories instantly'**
   String get heroTitle;
 
   /// No description provided for @aiScanStep1.
@@ -6944,6 +6944,450 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Healthy & lean'**
   String get dishTagHealthy;
+
+  /// No description provided for @onboardingSkip.
+  ///
+  /// In en, this message translates to:
+  /// **'Skip'**
+  String get onboardingSkip;
+
+  /// No description provided for @goalGainWeightTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Gain weight'**
+  String get goalGainWeightTitle;
+
+  /// No description provided for @basicInfoTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your basic info'**
+  String get basicInfoTitle;
+
+  /// No description provided for @basicInfoSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'So CalGo can personalize your daily calorie target'**
+  String get basicInfoSubtitle;
+
+  /// No description provided for @targetWeightOptionalHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Maintain goal: keep your current weight'**
+  String get targetWeightOptionalHint;
+
+  /// No description provided for @caloriePlanTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your daily calorie plan'**
+  String get caloriePlanTitle;
+
+  /// No description provided for @caloriePlanSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Calculated with Mifflin-St Jeor and your activity level'**
+  String get caloriePlanSubtitle;
+
+  /// No description provided for @mifflinFormulaNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Mifflin-St Jeor formula'**
+  String get mifflinFormulaNote;
+
+  /// No description provided for @projectedTimelineTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Projected timeline'**
+  String get projectedTimelineTitle;
+
+  /// No description provided for @projectedWeeksValue.
+  ///
+  /// In en, this message translates to:
+  /// **'About {weeks} weeks'**
+  String projectedWeeksValue(int weeks);
+
+  /// No description provided for @projectedTargetDateNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Projected to reach {targetWeight} kg by {date}'**
+  String projectedTargetDateNote(String targetWeight, String date);
+
+  /// No description provided for @projectedMaintainNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Stay steady around {targetWeight} kg every week'**
+  String projectedMaintainNote(String targetWeight);
+
+  /// No description provided for @firstScanStepTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Try your first meal scan right now'**
+  String get firstScanStepTitle;
+
+  /// No description provided for @firstScanStepSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Snap your meal for free or tap a sample Vietnamese dish below'**
+  String get firstScanStepSubtitle;
+
+  /// No description provided for @scanRealMealButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Take a meal photo'**
+  String get scanRealMealButton;
+
+  /// No description provided for @pickFromGalleryButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick from gallery'**
+  String get pickFromGalleryButton;
+
+  /// No description provided for @trySampleDishLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'No food nearby? Try a sample Vietnamese dish:'**
+  String get trySampleDishLabel;
+
+  /// No description provided for @mealGoalPercentBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'This meal = {percent}% of your daily goal'**
+  String mealGoalPercentBadge(int percent);
+
+  /// No description provided for @firstScanContinueButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Awesome, continue'**
+  String get firstScanContinueButton;
+
+  /// No description provided for @sampleDishPhoBo.
+  ///
+  /// In en, this message translates to:
+  /// **'Phở bò (Beef Pho)'**
+  String get sampleDishPhoBo;
+
+  /// No description provided for @sampleDishComTam.
+  ///
+  /// In en, this message translates to:
+  /// **'Cơm tấm (Grilled Pork Rice)'**
+  String get sampleDishComTam;
+
+  /// No description provided for @sampleDishBanhMi.
+  ///
+  /// In en, this message translates to:
+  /// **'Bánh mì thịt'**
+  String get sampleDishBanhMi;
+
+  /// No description provided for @sampleDishBunBo.
+  ///
+  /// In en, this message translates to:
+  /// **'Bún bò Huế'**
+  String get sampleDishBunBo;
+
+  /// No description provided for @sampleDishBunCha.
+  ///
+  /// In en, this message translates to:
+  /// **'Bún chả Hà Nội'**
+  String get sampleDishBunCha;
+
+  /// No description provided for @sampleDishGoiCuon.
+  ///
+  /// In en, this message translates to:
+  /// **'Gỏi cuốn (Fresh Spring Rolls)'**
+  String get sampleDishGoiCuon;
+
+  /// No description provided for @notifStepTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Remind you to log meals'**
+  String get notifStepTitle;
+
+  /// No description provided for @notifStepSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Get gentle lunch and dinner nudges so you keep your streak and hit your target on time'**
+  String get notifStepSubtitle;
+
+  /// No description provided for @lunchReminderLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Lunch reminder'**
+  String get lunchReminderLabel;
+
+  /// No description provided for @dinnerReminderLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Dinner reminder'**
+  String get dinnerReminderLabel;
+
+  /// No description provided for @enableRemindersButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Enable meal reminders'**
+  String get enableRemindersButton;
+
+  /// No description provided for @remindMeLaterButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Maybe later'**
+  String get remindMeLaterButton;
+
+  /// No description provided for @paywallHeadlineLose.
+  ///
+  /// In en, this message translates to:
+  /// **'Lose weight sustainably with CalGo Pro'**
+  String get paywallHeadlineLose;
+
+  /// No description provided for @paywallHeadlineGain.
+  ///
+  /// In en, this message translates to:
+  /// **'Gain weight & muscle on target with CalGo Pro'**
+  String get paywallHeadlineGain;
+
+  /// No description provided for @paywallHeadlineMaintain.
+  ///
+  /// In en, this message translates to:
+  /// **'Stay balanced & maintain your shape with CalGo Pro'**
+  String get paywallHeadlineMaintain;
+
+  /// No description provided for @paywallHeadlineDefault.
+  ///
+  /// In en, this message translates to:
+  /// **'Track every Vietnamese meal effortlessly with CalGo Pro'**
+  String get paywallHeadlineDefault;
+
+  /// No description provided for @savePercentBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Save {percent}%'**
+  String savePercentBadge(int percent);
+
+  /// No description provided for @monthlyEquivalentNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Only {price}/month'**
+  String monthlyEquivalentNote(String price);
+
+  /// No description provided for @trialOfferBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'{period} free trial'**
+  String trialOfferBadge(String period);
+
+  /// No description provided for @introOfferBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Intro offer {price}'**
+  String introOfferBadge(String price);
+
+  /// No description provided for @startFreeTrialCta.
+  ///
+  /// In en, this message translates to:
+  /// **'Start free trial'**
+  String get startFreeTrialCta;
+
+  /// No description provided for @subscribeNowCta.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscribe now'**
+  String get subscribeNowCta;
+
+  /// No description provided for @offeringsLoadError.
+  ///
+  /// In en, this message translates to:
+  /// **'Unable to load store prices. Please try again.'**
+  String get offeringsLoadError;
+
+  /// No description provided for @retryButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Retry'**
+  String get retryButton;
+
+  /// No description provided for @manageSubscriptionSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Change plan, restore or cancel renewal anytime'**
+  String get manageSubscriptionSubtitle;
+
+  /// No description provided for @mealRemindersSheetTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Meal log reminders'**
+  String get mealRemindersSheetTitle;
+
+  /// No description provided for @remindersOffLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Off'**
+  String get remindersOffLabel;
+
+  /// No description provided for @linkAccountBannerTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Save your progress to the cloud'**
+  String get linkAccountBannerTitle;
+
+  /// No description provided for @linkAccountBannerSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in with Google or Apple to sync across devices'**
+  String get linkAccountBannerSubtitle;
+
+  /// No description provided for @streakPillLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'{days}d streak'**
+  String streakPillLabel(int days);
+
+  /// No description provided for @streakSheetTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Meal logging streak'**
+  String get streakSheetTitle;
+
+  /// No description provided for @streakSheetSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Log at least 1 meal per day to keep your streak alive'**
+  String get streakSheetSubtitle;
+
+  /// No description provided for @logMealTodayButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Log a meal today'**
+  String get logMealTodayButton;
+
+  /// No description provided for @day3SummaryTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your first 3-day recap'**
+  String get day3SummaryTitle;
+
+  /// No description provided for @day7SummaryTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your first 7-day recap'**
+  String get day7SummaryTitle;
+
+  /// No description provided for @summaryMealsLoggedLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Meals logged'**
+  String get summaryMealsLoggedLabel;
+
+  /// No description provided for @summaryMealsLoggedValue.
+  ///
+  /// In en, this message translates to:
+  /// **'{meals} meals ({days}/{totalDays} days)'**
+  String summaryMealsLoggedValue(int meals, int days, int totalDays);
+
+  /// No description provided for @summaryAvgCaloriesLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Avg kcal vs Goal'**
+  String get summaryAvgCaloriesLabel;
+
+  /// No description provided for @summaryAvgCaloriesValue.
+  ///
+  /// In en, this message translates to:
+  /// **'{avg} / {target} kcal'**
+  String summaryAvgCaloriesValue(int avg, int target);
+
+  /// No description provided for @summaryOnTrackMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Great rhythm! You\'re staying right on track with your calorie goal.'**
+  String get summaryOnTrackMessage;
+
+  /// No description provided for @summaryKeepGoingMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep logging meals daily so CalGo can fine-tune your progress.'**
+  String get summaryKeepGoingMessage;
+
+  /// No description provided for @portionSizeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Portion size'**
+  String get portionSizeLabel;
+
+  /// No description provided for @portionHalf.
+  ///
+  /// In en, this message translates to:
+  /// **'0.5x'**
+  String get portionHalf;
+
+  /// No description provided for @portionSmall.
+  ///
+  /// In en, this message translates to:
+  /// **'0.75x'**
+  String get portionSmall;
+
+  /// No description provided for @portionRegular.
+  ///
+  /// In en, this message translates to:
+  /// **'1x Regular'**
+  String get portionRegular;
+
+  /// No description provided for @portionLarge.
+  ///
+  /// In en, this message translates to:
+  /// **'1.5x Large'**
+  String get portionLarge;
+
+  /// No description provided for @portionDouble.
+  ///
+  /// In en, this message translates to:
+  /// **'2x'**
+  String get portionDouble;
+
+  /// No description provided for @editDishNameButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit dish name'**
+  String get editDishNameButton;
+
+  /// No description provided for @lowConfidenceTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Low confidence — which dish is this?'**
+  String get lowConfidenceTitle;
+
+  /// No description provided for @lowConfidenceSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick the closest match from the top 3 suggestions below:'**
+  String get lowConfidenceSubtitle;
+
+  /// No description provided for @chooseOtherDishName.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter another dish name'**
+  String get chooseOtherDishName;
+
+  /// No description provided for @legalConsentPrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'I am at least 16 years old and agree to the'**
+  String get legalConsentPrefix;
+
+  /// No description provided for @legalConsentAnd.
+  ///
+  /// In en, this message translates to:
+  /// **'and'**
+  String get legalConsentAnd;
+
+  /// No description provided for @legalConsentSuffix.
+  ///
+  /// In en, this message translates to:
+  /// **'(including processing of sensitive health/body data and cross-border service infrastructure).'**
+  String get legalConsentSuffix;
+
+  /// No description provided for @legalConsentRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Please check the box to agree to the Terms & Privacy Policy before continuing.'**
+  String get legalConsentRequired;
 }
 
 class _AppLocalizationsDelegate

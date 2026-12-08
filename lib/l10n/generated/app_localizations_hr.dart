@@ -1766,7 +1766,7 @@ class AppLocalizationsHr extends AppLocalizations {
   }
 
   @override
-  String get manageSubscription => 'Upravljanje pretplatom';
+  String get manageSubscription => 'Upravljaj pretplatom';
 
   @override
   String get manageSubscriptionFailed =>
@@ -3105,7 +3105,7 @@ class AppLocalizationsHr extends AppLocalizations {
       'Pronađite CalGo, povucite i ispustite widget na svoj zaslon.';
 
   @override
-  String get heroTitle => 'Praćenje kalorija\nolakšano';
+  String get heroTitle => 'Fotografiraj obrok\ni odmah saznaj kalorije';
 
   @override
   String get aiScanStep1 => 'Prepoznavanje hrane...';
@@ -3889,4 +3889,264 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get dishTagHealthy => 'Zdravo i lagano';
+
+  @override
+  String get onboardingSkip => 'Preskoči';
+
+  @override
+  String get goalGainWeightTitle => 'Dobiti na težini';
+
+  @override
+  String get basicInfoTitle => 'Osnovni podaci';
+
+  @override
+  String get basicInfoSubtitle =>
+      'Kako bi CalGo izračunao tvoj personalizirani dnevni unos kalorija';
+
+  @override
+  String get targetWeightOptionalHint =>
+      'Cilj održavanja: zadrži trenutnu težinu';
+
+  @override
+  String get caloriePlanTitle => 'Tvoj dnevni plan kalorija';
+
+  @override
+  String get caloriePlanSubtitle =>
+      'Izračunato pomoću formule Mifflin-St Jeor i tvoje razine aktivnosti';
+
+  @override
+  String get mifflinFormulaNote => 'Mifflin-St Jeor formula';
+
+  @override
+  String get projectedTimelineTitle => 'Predviđeno vrijeme';
+
+  @override
+  String projectedWeeksValue(int weeks) {
+    return 'Oko $weeks tjedana';
+  }
+
+  @override
+  String projectedTargetDateNote(String targetWeight, String date) {
+    return 'Očekivano dostizanje $targetWeight kg do $date';
+  }
+
+  @override
+  String projectedMaintainNote(String targetWeight) {
+    return 'Stabilno održavanje oko $targetWeight kg svaki tjedan';
+  }
+
+  @override
+  String get firstScanStepTitle => 'Isprobaj svoje prvo skeniranje obroka';
+
+  @override
+  String get firstScanStepSubtitle =>
+      'Fotografiraj obrok besplatno ili odaberi ogledno jelo ispod';
+
+  @override
+  String get scanRealMealButton => 'Fotografiraj obrok';
+
+  @override
+  String get pickFromGalleryButton => 'Odaberi iz galerije';
+
+  @override
+  String get trySampleDishLabel =>
+      'Nemaš obrok pri ruci? Isprobaj ogledno jelo:';
+
+  @override
+  String mealGoalPercentBadge(int percent) {
+    return 'Ovaj obrok = $percent% tvog dnevnog cilja';
+  }
+
+  @override
+  String get firstScanContinueButton => 'Odlično, nastavi';
+
+  @override
+  String get sampleDishPhoBo => 'Phở bò (goveđi pho)';
+
+  @override
+  String get sampleDishComTam => 'Cơm tấm (riža sa svinjetinom)';
+
+  @override
+  String get sampleDishBanhMi => 'Bánh mì s mesom';
+
+  @override
+  String get sampleDishBunBo => 'Bún bò Huế';
+
+  @override
+  String get sampleDishBunCha => 'Bún chả Hà Nội';
+
+  @override
+  String get sampleDishGoiCuon => 'Gỏi cuốn (svježe rolice)';
+
+  @override
+  String get notifStepTitle => 'Podsjetnik za bilježenje obroka';
+
+  @override
+  String get notifStepSubtitle =>
+      'Blagi podsjetnici za ručak i večeru pomažu ti održati niz';
+
+  @override
+  String get lunchReminderLabel => 'Podsjetnik za ručak';
+
+  @override
+  String get dinnerReminderLabel => 'Podsjetnik za večeru';
+
+  @override
+  String get enableRemindersButton => 'Uključi podsjetnike';
+
+  @override
+  String get remindMeLaterButton => 'Možda kasnije';
+
+  @override
+  String get paywallHeadlineLose => 'Smršavi održivo uz CalGo Pro';
+
+  @override
+  String get paywallHeadlineGain => 'Dobij na težini i mišićima uz CalGo Pro';
+
+  @override
+  String get paywallHeadlineMaintain => 'Održi formu i ravnotežu uz CalGo Pro';
+
+  @override
+  String get paywallHeadlineDefault =>
+      'Prati svaki obrok bez muke uz CalGo Pro';
+
+  @override
+  String savePercentBadge(int percent) {
+    return 'Uštedi $percent%';
+  }
+
+  @override
+  String monthlyEquivalentNote(String price) {
+    return 'Samo $price/mj.';
+  }
+
+  @override
+  String trialOfferBadge(String period) {
+    return '$period besplatno';
+  }
+
+  @override
+  String introOfferBadge(String price) {
+    return 'Uvodna ponuda $price';
+  }
+
+  @override
+  String get startFreeTrialCta => 'Započni besplatno probno razdoblje';
+
+  @override
+  String get subscribeNowCta => 'Pretplati se sada';
+
+  @override
+  String get offeringsLoadError =>
+      'Učitavanje cijena iz trgovine nije uspjelo. Pokušaj ponovno.';
+
+  @override
+  String get retryButton => 'Pokušaj ponovno';
+
+  @override
+  String get manageSubscriptionSubtitle =>
+      'Promijeni plan, vrati kupnju ili otkaži u bilo kojem trenutku';
+
+  @override
+  String get mealRemindersSheetTitle => 'Podsjetnici za obroke';
+
+  @override
+  String get remindersOffLabel => 'Isključeno';
+
+  @override
+  String get linkAccountBannerTitle => 'Spremi napredak u oblak';
+
+  @override
+  String get linkAccountBannerSubtitle =>
+      'Prijavi se putem Googlea ili Applea za sinkronizaciju';
+
+  @override
+  String streakPillLabel(int days) {
+    return '${days}d niz';
+  }
+
+  @override
+  String get streakSheetTitle => 'Niz bilježenja obroka';
+
+  @override
+  String get streakSheetSubtitle =>
+      'Zabilježi barem 1 obrok dnevno da održiš niz';
+
+  @override
+  String get logMealTodayButton => 'Zabilježi obrok danas';
+
+  @override
+  String get day3SummaryTitle => 'Sažetak prva 3 dana';
+
+  @override
+  String get day7SummaryTitle => 'Sažetak prvih 7 dana';
+
+  @override
+  String get summaryMealsLoggedLabel => 'Zabilježeni obroci';
+
+  @override
+  String summaryMealsLoggedValue(int meals, int days, int totalDays) {
+    return '$meals obroka ($days/$totalDays dana)';
+  }
+
+  @override
+  String get summaryAvgCaloriesLabel => 'Prosjek kcal / Cilj';
+
+  @override
+  String summaryAvgCaloriesValue(int avg, int target) {
+    return '$avg / $target kcal';
+  }
+
+  @override
+  String get summaryOnTrackMessage =>
+      'Odličan ritam! Držiš se svog dnevnog cilja kalorija.';
+
+  @override
+  String get summaryKeepGoingMessage =>
+      'Nastavi bilježiti obroke svaki dan za još preciznije preporuke.';
+
+  @override
+  String get portionSizeLabel => 'Veličina porcije';
+
+  @override
+  String get portionHalf => '0.5x';
+
+  @override
+  String get portionSmall => '0.75x';
+
+  @override
+  String get portionRegular => '1x Standard';
+
+  @override
+  String get portionLarge => '1.5x Veliko';
+
+  @override
+  String get portionDouble => '2x';
+
+  @override
+  String get editDishNameButton => 'Uredi naziv jela';
+
+  @override
+  String get lowConfidenceTitle => 'Niska sigurnost — koje je ovo jelo?';
+
+  @override
+  String get lowConfidenceSubtitle =>
+      'Odaberi najtočniji pogodak među top 3 prijedloga ispod:';
+
+  @override
+  String get chooseOtherDishName => 'Unesi drugi naziv jela';
+
+  @override
+  String get legalConsentPrefix => 'Imam najmanje 16 godina i slažem se s';
+
+  @override
+  String get legalConsentAnd => 'i';
+
+  @override
+  String get legalConsentSuffix =>
+      '(uključujući obradu osjetljivih zdravstvenih/tjelesnih podataka i prekogranični prijenos za rad usluge).';
+
+  @override
+  String get legalConsentRequired =>
+      'Označite okvir za prihvaćanje Uvjeta i Pravila privatnosti prije nastavka.';
 }

@@ -3074,7 +3074,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Tìm ứng dụng CalGo, kéo và thả tiện ích vào vị trí bạn muốn.';
 
   @override
-  String get heroTitle => 'Theo dõi calo\ndễ dàng hơn bao giờ hết';
+  String get heroTitle => 'Chụp ảnh món ăn,\nbiết ngay calo';
 
   @override
   String get aiScanStep1 => 'Đang nhận diện món ăn...';
@@ -3863,4 +3863,267 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get dishTagHealthy => 'Healthy • Ít béo';
+
+  @override
+  String get onboardingSkip => 'Bỏ qua';
+
+  @override
+  String get goalGainWeightTitle => 'Tăng cân';
+
+  @override
+  String get basicInfoTitle => 'Thông tin cơ bản';
+
+  @override
+  String get basicInfoSubtitle =>
+      'Để CalGo tính lượng calo phù hợp nhất với cơ thể bạn';
+
+  @override
+  String get targetWeightOptionalHint =>
+      'Mục tiêu duy trì: giữ nguyên mức cân hiện tại';
+
+  @override
+  String get caloriePlanTitle => 'Mục tiêu calo hằng ngày của bạn';
+
+  @override
+  String get caloriePlanSubtitle =>
+      'Tính theo công thức khoa học Mifflin-St Jeor và mức vận động của bạn';
+
+  @override
+  String get mifflinFormulaNote => 'Công thức Mifflin-St Jeor';
+
+  @override
+  String get projectedTimelineTitle => 'Lộ trình dự kiến';
+
+  @override
+  String projectedWeeksValue(int weeks) {
+    return 'Khoảng $weeks tuần';
+  }
+
+  @override
+  String projectedTargetDateNote(String targetWeight, String date) {
+    return 'Dự kiến đạt $targetWeight kg vào $date';
+  }
+
+  @override
+  String projectedMaintainNote(String targetWeight) {
+    return 'Giữ ổn định quanh $targetWeight kg mỗi tuần';
+  }
+
+  @override
+  String get firstScanStepTitle => 'Thử quét bữa ăn đầu tiên ngay';
+
+  @override
+  String get firstScanStepSubtitle =>
+      'Chụp ảnh món đang ăn (miễn phí) hoặc chọn nhanh một món Việt mẫu bên dưới';
+
+  @override
+  String get scanRealMealButton => 'Chụp ảnh món ăn ngay';
+
+  @override
+  String get pickFromGalleryButton => 'Chọn ảnh có sẵn';
+
+  @override
+  String get trySampleDishLabel =>
+      'Chưa có món ăn trước mặt? Thử ngay món Việt mẫu:';
+
+  @override
+  String mealGoalPercentBadge(int percent) {
+    return 'Bữa này = $percent% mục tiêu ngày của bạn';
+  }
+
+  @override
+  String get firstScanContinueButton => 'Tuyệt vời, tiếp tục';
+
+  @override
+  String get sampleDishPhoBo => 'Phở bò tái chín';
+
+  @override
+  String get sampleDishComTam => 'Cơm tấm sườn nướng';
+
+  @override
+  String get sampleDishBanhMi => 'Bánh mì thịt xíu mại';
+
+  @override
+  String get sampleDishBunBo => 'Bún bò Huế';
+
+  @override
+  String get sampleDishBunCha => 'Bún chả Hà Nội';
+
+  @override
+  String get sampleDishGoiCuon => 'Gỏi cuốn tôm thịt';
+
+  @override
+  String get notifStepTitle => 'Nhắc bạn ghi bữa ăn';
+
+  @override
+  String get notifStepSubtitle =>
+      'Bật nhắc nhẹ vào bữa trưa và bữa tối để bạn không quên giữ chuỗi ngày và đạt mục tiêu đúng hẹn';
+
+  @override
+  String get lunchReminderLabel => 'Nhắc bữa trưa';
+
+  @override
+  String get dinnerReminderLabel => 'Nhắc bữa tối';
+
+  @override
+  String get enableRemindersButton => 'Bật nhắc nhở ghi bữa';
+
+  @override
+  String get remindMeLaterButton => 'Để sau';
+
+  @override
+  String get paywallHeadlineLose => 'Giảm cân bền vững hơn cùng CalGo Pro';
+
+  @override
+  String get paywallHeadlineGain =>
+      'Tăng cân & xây cơ chuẩn calo cùng CalGo Pro';
+
+  @override
+  String get paywallHeadlineMaintain =>
+      'Giữ dáng & ăn ngon chuẩn calo cùng CalGo Pro';
+
+  @override
+  String get paywallHeadlineDefault =>
+      'Quét món Việt chuẩn xác mỗi ngày cùng CalGo Pro';
+
+  @override
+  String savePercentBadge(int percent) {
+    return 'Tiết kiệm $percent%';
+  }
+
+  @override
+  String monthlyEquivalentNote(String price) {
+    return 'Chỉ $price/tháng';
+  }
+
+  @override
+  String trialOfferBadge(String period) {
+    return 'Dùng thử miễn phí $period';
+  }
+
+  @override
+  String introOfferBadge(String price) {
+    return 'Ưu đãi mở đầu $price';
+  }
+
+  @override
+  String get startFreeTrialCta => 'Bắt đầu dùng thử miễn phí';
+
+  @override
+  String get subscribeNowCta => 'Đăng ký ngay';
+
+  @override
+  String get offeringsLoadError =>
+      'Chưa tải được bảng giá từ cửa hàng. Vui lòng thử lại.';
+
+  @override
+  String get retryButton => 'Thử lại';
+
+  @override
+  String get manageSubscriptionSubtitle =>
+      'Đổi gói, khôi phục hoặc hủy gia hạn bất cứ lúc nào';
+
+  @override
+  String get mealRemindersSheetTitle => 'Cài đặt nhắc ghi bữa ăn';
+
+  @override
+  String get remindersOffLabel => 'Đã tắt';
+
+  @override
+  String get linkAccountBannerTitle => 'Lưu nhật ký lên đám mây';
+
+  @override
+  String get linkAccountBannerSubtitle =>
+      'Đăng nhập Google hoặc Apple để đồng bộ khi đổi máy';
+
+  @override
+  String streakPillLabel(int days) {
+    return '$days ngày';
+  }
+
+  @override
+  String get streakSheetTitle => 'Chuỗi ngày ghi bữa ăn';
+
+  @override
+  String get streakSheetSubtitle =>
+      'Chỉ cần ghi ít nhất 1 bữa mỗi ngày để duy trì chuỗi ngày liên tiếp';
+
+  @override
+  String get logMealTodayButton => 'Ghi bữa ăn hôm nay';
+
+  @override
+  String get day3SummaryTitle => 'Tổng kết 3 ngày đầu tiên';
+
+  @override
+  String get day7SummaryTitle => 'Tổng kết 7 ngày đầu tiên';
+
+  @override
+  String get summaryMealsLoggedLabel => 'Bữa ăn đã ghi';
+
+  @override
+  String summaryMealsLoggedValue(int meals, int days, int totalDays) {
+    return '$meals bữa ($days/$totalDays ngày)';
+  }
+
+  @override
+  String get summaryAvgCaloriesLabel => 'Calo TB vs Mục tiêu';
+
+  @override
+  String summaryAvgCaloriesValue(int avg, int target) {
+    return '$avg / $target kcal';
+  }
+
+  @override
+  String get summaryOnTrackMessage =>
+      'Nhịp độ rất tốt! Bạn đang bám sát mục tiêu calo mỗi ngày.';
+
+  @override
+  String get summaryKeepGoingMessage =>
+      'Hãy tiếp tục quét thêm bữa ăn mỗi ngày để CalGo cân chỉnh gợi ý chuẩn hơn cho bạn.';
+
+  @override
+  String get portionSizeLabel => 'Khẩu phần';
+
+  @override
+  String get portionHalf => '0.5x';
+
+  @override
+  String get portionSmall => '0.75x';
+
+  @override
+  String get portionRegular => '1x Chuẩn';
+
+  @override
+  String get portionLarge => '1.5x Lớn';
+
+  @override
+  String get portionDouble => '2x';
+
+  @override
+  String get editDishNameButton => 'Sửa tên món';
+
+  @override
+  String get lowConfidenceTitle =>
+      'Ảnh hơi khó nhận diện — bạn đang ăn món nào?';
+
+  @override
+  String get lowConfidenceSubtitle =>
+      'Chọn đúng món trong top 3 gợi ý bên dưới để tính calo chính xác hơn:';
+
+  @override
+  String get chooseOtherDishName => 'Nhập tên món khác';
+
+  @override
+  String get legalConsentPrefix => 'Tôi từ đủ 16 tuổi trở lên, đồng ý với';
+
+  @override
+  String get legalConsentAnd => 'và';
+
+  @override
+  String get legalConsentSuffix =>
+      '(bao gồm xử lý dữ liệu sức khỏe/thể trạng nhạy cảm và chuyển dữ liệu vận hành dịch vụ).';
+
+  @override
+  String get legalConsentRequired =>
+      'Vui lòng tích chọn đồng ý Điều khoản & Chính sách bảo mật trước khi tiếp tục.';
 }

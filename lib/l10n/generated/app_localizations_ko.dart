@@ -2967,7 +2967,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get howToAddAndroidStep3 => 'CalGo를 찾아 원하는 위치로 드래그하여 배치합니다.';
 
   @override
-  String get heroTitle => '칼로리 기록을\n쉽고 간편하게';
+  String get heroTitle => '음식을 찍기만 하면\n칼로리를 바로 확인';
 
   @override
   String get aiScanStep1 => '음식 인식 중...';
@@ -3719,4 +3719,249 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get dishTagHealthy => '헬시 • 저지방';
+
+  @override
+  String get onboardingSkip => '건너뛰기';
+
+  @override
+  String get goalGainWeightTitle => '체중 증가';
+
+  @override
+  String get basicInfoTitle => '기본 정보';
+
+  @override
+  String get basicInfoSubtitle => '몸에 맞는 하루 목표 칼로리를 계산하기 위해 필요합니다';
+
+  @override
+  String get targetWeightOptionalHint => '유지 목표: 현재 체중을 유지합니다';
+
+  @override
+  String get caloriePlanTitle => '맞춤 하루 칼로리 목표';
+
+  @override
+  String get caloriePlanSubtitle => 'Mifflin-St Jeor 공식과 활동량을 기반으로 계산했습니다';
+
+  @override
+  String get mifflinFormulaNote => 'Mifflin-St Jeor 공식';
+
+  @override
+  String get projectedTimelineTitle => '예상 달성 기간';
+
+  @override
+  String projectedWeeksValue(int weeks) {
+    return '약 $weeks주';
+  }
+
+  @override
+  String projectedTargetDateNote(String targetWeight, String date) {
+    return '$date경 $targetWeight kg 달성 예상';
+  }
+
+  @override
+  String projectedMaintainNote(String targetWeight) {
+    return '매주 $targetWeight kg 전후를 안정적으로 유지';
+  }
+
+  @override
+  String get firstScanStepTitle => '지금 첫 식사를 스캔해 보세요';
+
+  @override
+  String get firstScanStepSubtitle => '음식을 무료로 찍거나 아래 샘플 베트남 요리를 선택해 보세요';
+
+  @override
+  String get scanRealMealButton => '음식 사진 찍기';
+
+  @override
+  String get pickFromGalleryButton => '갤러리에서 선택';
+
+  @override
+  String get trySampleDishLabel => '주변에 음식이 없나요? 샘플 요리로 체험해 보세요:';
+
+  @override
+  String mealGoalPercentBadge(int percent) {
+    return '이 식사 = 하루 목표의 $percent%';
+  }
+
+  @override
+  String get firstScanContinueButton => '좋아요, 계속하기';
+
+  @override
+  String get sampleDishPhoBo => '퍼 보 (소고기 쌀국수)';
+
+  @override
+  String get sampleDishComTam => '껌땀 (돼지갈비 덮밥)';
+
+  @override
+  String get sampleDishBanhMi => '반미 (베트남 샌드위치)';
+
+  @override
+  String get sampleDishBunBo => '분보후에';
+
+  @override
+  String get sampleDishBunCha => '분짜 하노이';
+
+  @override
+  String get sampleDishGoiCuon => '고이꾸온 (월남쌈)';
+
+  @override
+  String get notifStepTitle => '식사 기록 알림 받기';
+
+  @override
+  String get notifStepSubtitle => '점심·저녁 가벼운 알림으로 연속 기록과 목표 달성을 놓치지 마세요';
+
+  @override
+  String get lunchReminderLabel => '점심 알림';
+
+  @override
+  String get dinnerReminderLabel => '저녁 알림';
+
+  @override
+  String get enableRemindersButton => '알림 켜기';
+
+  @override
+  String get remindMeLaterButton => '나중에';
+
+  @override
+  String get paywallHeadlineLose => 'CalGo Pro와 함께 건강한 감량 시작';
+
+  @override
+  String get paywallHeadlineGain => 'CalGo Pro로 정확한 칼로리 증량 & 근성장';
+
+  @override
+  String get paywallHeadlineMaintain => 'CalGo Pro로 균형 잡힌 체중 유지하기';
+
+  @override
+  String get paywallHeadlineDefault => 'CalGo Pro로 매일 식단을 간편하게 기록하세요';
+
+  @override
+  String savePercentBadge(int percent) {
+    return '$percent% 할인';
+  }
+
+  @override
+  String monthlyEquivalentNote(String price) {
+    return '월 $price 상당';
+  }
+
+  @override
+  String trialOfferBadge(String period) {
+    return '$period 무료 체험';
+  }
+
+  @override
+  String introOfferBadge(String price) {
+    return '첫 결제 특가 $price';
+  }
+
+  @override
+  String get startFreeTrialCta => '무료 체험 시작하기';
+
+  @override
+  String get subscribeNowCta => '지금 구독하기';
+
+  @override
+  String get offeringsLoadError => '가격 정보를 불러오지 못했습니다. 다시 시도해 주세요.';
+
+  @override
+  String get retryButton => '다시 시도';
+
+  @override
+  String get manageSubscriptionSubtitle => '요금제 변경, 복원 또는 자동 갱신 해지를 언제든 진행하세요';
+
+  @override
+  String get mealRemindersSheetTitle => '식사 기록 알림 설정';
+
+  @override
+  String get remindersOffLabel => '꺼짐';
+
+  @override
+  String get linkAccountBannerTitle => '기록을 클라우드에 안전하게 저장';
+
+  @override
+  String get linkAccountBannerSubtitle => 'Google 또는 Apple로 로그인해 기기 간 동기화하세요';
+
+  @override
+  String streakPillLabel(int days) {
+    return '$days일 연속';
+  }
+
+  @override
+  String get streakSheetTitle => '연속 식사 기록';
+
+  @override
+  String get streakSheetSubtitle => '하루 1끼 이상 기록하면 연속 기록이 유지됩니다';
+
+  @override
+  String get logMealTodayButton => '오늘 식사 기록하기';
+
+  @override
+  String get day3SummaryTitle => '첫 3일 요약';
+
+  @override
+  String get day7SummaryTitle => '첫 7일 요약';
+
+  @override
+  String get summaryMealsLoggedLabel => '기록한 식사';
+
+  @override
+  String summaryMealsLoggedValue(int meals, int days, int totalDays) {
+    return '$meals끼 ($days/$totalDays일)';
+  }
+
+  @override
+  String get summaryAvgCaloriesLabel => '평균 칼로리 / 목표';
+
+  @override
+  String summaryAvgCaloriesValue(int avg, int target) {
+    return '$avg / $target kcal';
+  }
+
+  @override
+  String get summaryOnTrackMessage => '좋은 리듬이에요! 매일 목표 칼로리를 잘 지키고 있습니다.';
+
+  @override
+  String get summaryKeepGoingMessage => '매일 식사를 기록하면 CalGo가 더 정확한 가이드를 드려요.';
+
+  @override
+  String get portionSizeLabel => '1회 섭취량';
+
+  @override
+  String get portionHalf => '0.5x';
+
+  @override
+  String get portionSmall => '0.75x';
+
+  @override
+  String get portionRegular => '1x 보통';
+
+  @override
+  String get portionLarge => '1.5x 곱빼기';
+
+  @override
+  String get portionDouble => '2x';
+
+  @override
+  String get editDishNameButton => '음식 이름 수정';
+
+  @override
+  String get lowConfidenceTitle => '인식 정확도가 낮아요 — 어떤 음식인가요?';
+
+  @override
+  String get lowConfidenceSubtitle => '아래 상위 3개 후보 중 가장 알맞은 음식을 선택하세요:';
+
+  @override
+  String get chooseOtherDishName => '다른 음식 이름 입력';
+
+  @override
+  String get legalConsentPrefix => '본인은 만 16세 이상이며,';
+
+  @override
+  String get legalConsentAnd => '및';
+
+  @override
+  String get legalConsentSuffix =>
+      '(민감한 건강·신체 데이터 처리 및 서비스 운영을 위한 국외 이전 포함)에 동의합니다.';
+
+  @override
+  String get legalConsentRequired => '계속하려면 이용약관 및 개인정보 처리방침에 동의해 주세요.';
 }

@@ -3078,7 +3078,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Find CalGo, drag and drop the widget onto your screen.';
 
   @override
-  String get heroTitle => 'Calorie tracking\nmade easy';
+  String get heroTitle => 'Snap a meal photo,\nknow calories instantly';
 
   @override
   String get aiScanStep1 => 'Identifying food...';
@@ -3856,4 +3856,267 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get dishTagHealthy => 'Healthy & lean';
+
+  @override
+  String get onboardingSkip => 'Skip';
+
+  @override
+  String get goalGainWeightTitle => 'Gain weight';
+
+  @override
+  String get basicInfoTitle => 'Your basic info';
+
+  @override
+  String get basicInfoSubtitle =>
+      'So CalGo can personalize your daily calorie target';
+
+  @override
+  String get targetWeightOptionalHint =>
+      'Maintain goal: keep your current weight';
+
+  @override
+  String get caloriePlanTitle => 'Your daily calorie plan';
+
+  @override
+  String get caloriePlanSubtitle =>
+      'Calculated with Mifflin-St Jeor and your activity level';
+
+  @override
+  String get mifflinFormulaNote => 'Mifflin-St Jeor formula';
+
+  @override
+  String get projectedTimelineTitle => 'Projected timeline';
+
+  @override
+  String projectedWeeksValue(int weeks) {
+    return 'About $weeks weeks';
+  }
+
+  @override
+  String projectedTargetDateNote(String targetWeight, String date) {
+    return 'Projected to reach $targetWeight kg by $date';
+  }
+
+  @override
+  String projectedMaintainNote(String targetWeight) {
+    return 'Stay steady around $targetWeight kg every week';
+  }
+
+  @override
+  String get firstScanStepTitle => 'Try your first meal scan right now';
+
+  @override
+  String get firstScanStepSubtitle =>
+      'Snap your meal for free or tap a sample Vietnamese dish below';
+
+  @override
+  String get scanRealMealButton => 'Take a meal photo';
+
+  @override
+  String get pickFromGalleryButton => 'Pick from gallery';
+
+  @override
+  String get trySampleDishLabel =>
+      'No food nearby? Try a sample Vietnamese dish:';
+
+  @override
+  String mealGoalPercentBadge(int percent) {
+    return 'This meal = $percent% of your daily goal';
+  }
+
+  @override
+  String get firstScanContinueButton => 'Awesome, continue';
+
+  @override
+  String get sampleDishPhoBo => 'Phở bò (Beef Pho)';
+
+  @override
+  String get sampleDishComTam => 'Cơm tấm (Grilled Pork Rice)';
+
+  @override
+  String get sampleDishBanhMi => 'Bánh mì thịt';
+
+  @override
+  String get sampleDishBunBo => 'Bún bò Huế';
+
+  @override
+  String get sampleDishBunCha => 'Bún chả Hà Nội';
+
+  @override
+  String get sampleDishGoiCuon => 'Gỏi cuốn (Fresh Spring Rolls)';
+
+  @override
+  String get notifStepTitle => 'Remind you to log meals';
+
+  @override
+  String get notifStepSubtitle =>
+      'Get gentle lunch and dinner nudges so you keep your streak and hit your target on time';
+
+  @override
+  String get lunchReminderLabel => 'Lunch reminder';
+
+  @override
+  String get dinnerReminderLabel => 'Dinner reminder';
+
+  @override
+  String get enableRemindersButton => 'Enable meal reminders';
+
+  @override
+  String get remindMeLaterButton => 'Maybe later';
+
+  @override
+  String get paywallHeadlineLose => 'Lose weight sustainably with CalGo Pro';
+
+  @override
+  String get paywallHeadlineGain =>
+      'Gain weight & muscle on target with CalGo Pro';
+
+  @override
+  String get paywallHeadlineMaintain =>
+      'Stay balanced & maintain your shape with CalGo Pro';
+
+  @override
+  String get paywallHeadlineDefault =>
+      'Track every Vietnamese meal effortlessly with CalGo Pro';
+
+  @override
+  String savePercentBadge(int percent) {
+    return 'Save $percent%';
+  }
+
+  @override
+  String monthlyEquivalentNote(String price) {
+    return 'Only $price/month';
+  }
+
+  @override
+  String trialOfferBadge(String period) {
+    return '$period free trial';
+  }
+
+  @override
+  String introOfferBadge(String price) {
+    return 'Intro offer $price';
+  }
+
+  @override
+  String get startFreeTrialCta => 'Start free trial';
+
+  @override
+  String get subscribeNowCta => 'Subscribe now';
+
+  @override
+  String get offeringsLoadError =>
+      'Unable to load store prices. Please try again.';
+
+  @override
+  String get retryButton => 'Retry';
+
+  @override
+  String get manageSubscriptionSubtitle =>
+      'Change plan, restore or cancel renewal anytime';
+
+  @override
+  String get mealRemindersSheetTitle => 'Meal log reminders';
+
+  @override
+  String get remindersOffLabel => 'Off';
+
+  @override
+  String get linkAccountBannerTitle => 'Save your progress to the cloud';
+
+  @override
+  String get linkAccountBannerSubtitle =>
+      'Sign in with Google or Apple to sync across devices';
+
+  @override
+  String streakPillLabel(int days) {
+    return '${days}d streak';
+  }
+
+  @override
+  String get streakSheetTitle => 'Meal logging streak';
+
+  @override
+  String get streakSheetSubtitle =>
+      'Log at least 1 meal per day to keep your streak alive';
+
+  @override
+  String get logMealTodayButton => 'Log a meal today';
+
+  @override
+  String get day3SummaryTitle => 'Your first 3-day recap';
+
+  @override
+  String get day7SummaryTitle => 'Your first 7-day recap';
+
+  @override
+  String get summaryMealsLoggedLabel => 'Meals logged';
+
+  @override
+  String summaryMealsLoggedValue(int meals, int days, int totalDays) {
+    return '$meals meals ($days/$totalDays days)';
+  }
+
+  @override
+  String get summaryAvgCaloriesLabel => 'Avg kcal vs Goal';
+
+  @override
+  String summaryAvgCaloriesValue(int avg, int target) {
+    return '$avg / $target kcal';
+  }
+
+  @override
+  String get summaryOnTrackMessage =>
+      'Great rhythm! You\'re staying right on track with your calorie goal.';
+
+  @override
+  String get summaryKeepGoingMessage =>
+      'Keep logging meals daily so CalGo can fine-tune your progress.';
+
+  @override
+  String get portionSizeLabel => 'Portion size';
+
+  @override
+  String get portionHalf => '0.5x';
+
+  @override
+  String get portionSmall => '0.75x';
+
+  @override
+  String get portionRegular => '1x Regular';
+
+  @override
+  String get portionLarge => '1.5x Large';
+
+  @override
+  String get portionDouble => '2x';
+
+  @override
+  String get editDishNameButton => 'Edit dish name';
+
+  @override
+  String get lowConfidenceTitle => 'Low confidence — which dish is this?';
+
+  @override
+  String get lowConfidenceSubtitle =>
+      'Pick the closest match from the top 3 suggestions below:';
+
+  @override
+  String get chooseOtherDishName => 'Enter another dish name';
+
+  @override
+  String get legalConsentPrefix =>
+      'I am at least 16 years old and agree to the';
+
+  @override
+  String get legalConsentAnd => 'and';
+
+  @override
+  String get legalConsentSuffix =>
+      '(including processing of sensitive health/body data and cross-border service infrastructure).';
+
+  @override
+  String get legalConsentRequired =>
+      'Please check the box to agree to the Terms & Privacy Policy before continuing.';
 }

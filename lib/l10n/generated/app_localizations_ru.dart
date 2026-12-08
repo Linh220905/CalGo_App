@@ -3115,7 +3115,7 @@ class AppLocalizationsRu extends AppLocalizations {
       'Найдите CalGo, перетащите виджет на удобное место экрана.';
 
   @override
-  String get heroTitle => 'Подсчет калорий\nпроще простого';
+  String get heroTitle => 'Сфотографируйте блюдо\nи сразу узнайте калории';
 
   @override
   String get aiScanStep1 => 'Распознавание блюда...';
@@ -3897,4 +3897,263 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get dishTagHealthy => 'Полезно и легко';
+
+  @override
+  String get onboardingSkip => 'Пропустить';
+
+  @override
+  String get goalGainWeightTitle => 'Набрать вес';
+
+  @override
+  String get basicInfoTitle => 'Базовые данные';
+
+  @override
+  String get basicInfoSubtitle =>
+      'Чтобы CalGo точно рассчитал вашу дневную норму калорий';
+
+  @override
+  String get targetWeightOptionalHint =>
+      'Поддержание: сохранение текущего веса';
+
+  @override
+  String get caloriePlanTitle => 'Ваш дневной план калорий';
+
+  @override
+  String get caloriePlanSubtitle =>
+      'Рассчитано по формуле Миффлина — Сан-Жеора и вашей активности';
+
+  @override
+  String get mifflinFormulaNote => 'Формула Миффлина — Сан-Жеора';
+
+  @override
+  String get projectedTimelineTitle => 'Прогнозируемый срок';
+
+  @override
+  String projectedWeeksValue(int weeks) {
+    return 'Около $weeks нед.';
+  }
+
+  @override
+  String projectedTargetDateNote(String targetWeight, String date) {
+    return 'Цель $targetWeight кг ориентировочно к $date';
+  }
+
+  @override
+  String projectedMaintainNote(String targetWeight) {
+    return 'Стабильное удержание около $targetWeight кг';
+  }
+
+  @override
+  String get firstScanStepTitle => 'Попробуйте первый скан прямо сейчас';
+
+  @override
+  String get firstScanStepSubtitle =>
+      'Сфотографируйте блюдо бесплатно или выберите пример блюда ниже';
+
+  @override
+  String get scanRealMealButton => 'Сфотографировать блюдо';
+
+  @override
+  String get pickFromGalleryButton => 'Выбрать из галереи';
+
+  @override
+  String get trySampleDishLabel =>
+      'Нет еды рядом? Попробуйте пример вьетнамского блюда:';
+
+  @override
+  String mealGoalPercentBadge(int percent) {
+    return 'Этот приём = $percent% вашей дневной нормы';
+  }
+
+  @override
+  String get firstScanContinueButton => 'Отлично, продолжить';
+
+  @override
+  String get sampleDishPhoBo => 'Фо бо (суп с говядиной)';
+
+  @override
+  String get sampleDishComTam => 'Ком там (рис со свининой гриль)';
+
+  @override
+  String get sampleDishBanhMi => 'Бань ми с мясом';
+
+  @override
+  String get sampleDishBunBo => 'Бун бо Хюэ';
+
+  @override
+  String get sampleDishBunCha => 'Бун ча по-ханойски';
+
+  @override
+  String get sampleDishGoiCuon => 'Гой куон (свежие роллы)';
+
+  @override
+  String get notifStepTitle => 'Напоминания о приёмах пищи';
+
+  @override
+  String get notifStepSubtitle =>
+      'Мягкие напоминания к обеду и ужину помогут не терять серию дней';
+
+  @override
+  String get lunchReminderLabel => 'Напоминание об обеде';
+
+  @override
+  String get dinnerReminderLabel => 'Напоминание об ужине';
+
+  @override
+  String get enableRemindersButton => 'Включить напоминания';
+
+  @override
+  String get remindMeLaterButton => 'Позже';
+
+  @override
+  String get paywallHeadlineLose => 'Худейте устойчиво вместе с CalGo Pro';
+
+  @override
+  String get paywallHeadlineGain => 'Набирайте массу и мышцы с CalGo Pro';
+
+  @override
+  String get paywallHeadlineMaintain => 'Поддерживайте форму легко с CalGo Pro';
+
+  @override
+  String get paywallHeadlineDefault => 'Отслеживайте каждое блюдо с CalGo Pro';
+
+  @override
+  String savePercentBadge(int percent) {
+    return 'Скидка $percent%';
+  }
+
+  @override
+  String monthlyEquivalentNote(String price) {
+    return 'Всего $price/мес';
+  }
+
+  @override
+  String trialOfferBadge(String period) {
+    return '$period бесплатно';
+  }
+
+  @override
+  String introOfferBadge(String price) {
+    return 'Стартовая цена $price';
+  }
+
+  @override
+  String get startFreeTrialCta => 'Начать бесплатный период';
+
+  @override
+  String get subscribeNowCta => 'Оформить подписку';
+
+  @override
+  String get offeringsLoadError =>
+      'Не удалось загрузить цены из магазина. Повторите попытку.';
+
+  @override
+  String get retryButton => 'Повторить';
+
+  @override
+  String get manageSubscriptionSubtitle =>
+      'Смена тарифа, восстановление и отмена в любое время';
+
+  @override
+  String get mealRemindersSheetTitle => 'Напоминания о еде';
+
+  @override
+  String get remindersOffLabel => 'Выкл.';
+
+  @override
+  String get linkAccountBannerTitle => 'Сохраните прогресс в облаке';
+
+  @override
+  String get linkAccountBannerSubtitle =>
+      'Войдите через Google или Apple для синхронизации';
+
+  @override
+  String streakPillLabel(int days) {
+    return '$days дн.';
+  }
+
+  @override
+  String get streakSheetTitle => 'Серия дней с записями';
+
+  @override
+  String get streakSheetSubtitle =>
+      'Записывайте хотя бы 1 блюдо в день для продолжения серии';
+
+  @override
+  String get logMealTodayButton => 'Записать приём пищи';
+
+  @override
+  String get day3SummaryTitle => 'Итоги первых 3 дней';
+
+  @override
+  String get day7SummaryTitle => 'Итоги первых 7 дней';
+
+  @override
+  String get summaryMealsLoggedLabel => 'Записано приёмов';
+
+  @override
+  String summaryMealsLoggedValue(int meals, int days, int totalDays) {
+    return '$meals блюд ($days/$totalDays дн.)';
+  }
+
+  @override
+  String get summaryAvgCaloriesLabel => 'Сред. ккал / Цель';
+
+  @override
+  String summaryAvgCaloriesValue(int avg, int target) {
+    return '$avg / $target ккал';
+  }
+
+  @override
+  String get summaryOnTrackMessage =>
+      'Отличный темп! Вы уверенно придерживаетесь дневной цели.';
+
+  @override
+  String get summaryKeepGoingMessage =>
+      'Продолжайте записывать блюда каждый день для более точных прогнозов.';
+
+  @override
+  String get portionSizeLabel => 'Размер порции';
+
+  @override
+  String get portionHalf => '0.5x';
+
+  @override
+  String get portionSmall => '0.75x';
+
+  @override
+  String get portionRegular => '1x Стандарт';
+
+  @override
+  String get portionLarge => '1.5x Большая';
+
+  @override
+  String get portionDouble => '2x';
+
+  @override
+  String get editDishNameButton => 'Изменить название';
+
+  @override
+  String get lowConfidenceTitle => 'Низкая уверенность — какое это блюдо?';
+
+  @override
+  String get lowConfidenceSubtitle =>
+      'Выберите наиболее подходящее блюдо из 3 вариантов:';
+
+  @override
+  String get chooseOtherDishName => 'Ввести другое название';
+
+  @override
+  String get legalConsentPrefix => 'Мне не менее 16 лет, и я принимаю';
+
+  @override
+  String get legalConsentAnd => 'и';
+
+  @override
+  String get legalConsentSuffix =>
+      '(включая обработку чувствительных данных о здоровье/теле и трансграничную передачу для работы сервиса).';
+
+  @override
+  String get legalConsentRequired =>
+      'Пожалуйста, отметьте согласие с Условиями и Политикой конфиденциальности, чтобы продолжить.';
 }

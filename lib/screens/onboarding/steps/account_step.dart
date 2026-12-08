@@ -9,6 +9,7 @@ import '../../../providers/home_provider.dart';
 import '../../../providers/onboarding_provider.dart';
 import '../../../providers/payment_provider.dart';
 import '../../../providers/app_settings_provider.dart';
+import '../../../widgets/legal_consent_checkbox.dart';
 import '../../../widgets/social_auth_button.dart';
 
 class AccountStep extends StatefulWidget {
@@ -21,6 +22,14 @@ class AccountStep extends StatefulWidget {
 class _AccountStepState extends State<AccountStep> {
   int _logoTapCount = 0;
   DateTime? _lastLogoTap;
+  bool _consentAccepted = false;
+  bool _consentError = false;
+
+  bool _ensureConsentAccepted(bool requiresConsent) {
+    if (!requiresConsent || _consentAccepted) return true;
+    setState(() => _consentError = true);
+    return false;
+  }
 
   @override
   void initState() {
@@ -269,11 +278,23 @@ class _AccountStepState extends State<AccountStep> {
                   ),
                 ),
               ),
+              if (settings.languageCode == 'vi') ...[
+                LegalConsentCheckbox(
+                  checked: _consentAccepted,
+                  showError: _consentError,
+                  onToggle: () => setState(() {
+                    _consentAccepted = !_consentAccepted;
+                    if (_consentAccepted) _consentError = false;
+                  }),
+                ),
+                const SizedBox(height: 12),
+              ],
               SocialAuthButton(
                 type: SocialAuthType.google,
                 label: s.continueWithGoogle,
                 isLoading: auth.googleLoading,
                 onTap: () async {
+                  if (!_ensureConsentAccepted(settings.languageCode == 'vi')) return;
                   final authProvider = context.read<AuthProvider>();
                   final analytics = context.read<AnalyticsService>();
                   final success = await authProvider.signInWithGoogle();
@@ -316,6 +337,7 @@ class _AccountStepState extends State<AccountStep> {
                 label: s.continueWithApple,
                 isLoading: auth.appleLoading,
                 onTap: () async {
+                  if (!_ensureConsentAccepted(settings.languageCode == 'vi')) return;
                   final authProvider = context.read<AuthProvider>();
                   final onboarding = context.read<OnboardingProvider>();
                   final analytics = context.read<AnalyticsService>();

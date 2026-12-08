@@ -1781,7 +1781,7 @@ class AppLocalizationsDe extends AppLocalizations {
   }
 
   @override
-  String get manageSubscription => 'Abonnement verwalten';
+  String get manageSubscription => 'Abo verwalten';
 
   @override
   String get manageSubscriptionFailed =>
@@ -3131,7 +3131,7 @@ class AppLocalizationsDe extends AppLocalizations {
       'Suche CalGo und ziehe das Widget auf deinen Bildschirm.';
 
   @override
-  String get heroTitle => 'Kalorien erfassen\nleicht gemacht';
+  String get heroTitle => 'Mahlzeit fotografieren,\nKalorien sofort wissen';
 
   @override
   String get aiScanStep1 => 'Essen wird erkannt …';
@@ -3913,4 +3913,269 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get dishTagHealthy => 'Gesund & fettarm';
+
+  @override
+  String get onboardingSkip => 'Überspringen';
+
+  @override
+  String get goalGainWeightTitle => 'Zunehmen';
+
+  @override
+  String get basicInfoTitle => 'Deine Basisdaten';
+
+  @override
+  String get basicInfoSubtitle =>
+      'Damit CalGo dein persönliches Tageskalorienziel berechnen kann';
+
+  @override
+  String get targetWeightOptionalHint =>
+      'Ziel Halten: aktuelles Gewicht beibehalten';
+
+  @override
+  String get caloriePlanTitle => 'Dein täglicher Kalorienplan';
+
+  @override
+  String get caloriePlanSubtitle =>
+      'Berechnet nach der Mifflin-St-Jeor-Formel und deinem Aktivitätslevel';
+
+  @override
+  String get mifflinFormulaNote => 'Mifflin-St-Jeor-Formel';
+
+  @override
+  String get projectedTimelineTitle => 'Voraussichtlicher Zeitplan';
+
+  @override
+  String projectedWeeksValue(int weeks) {
+    return 'Etwa $weeks Wochen';
+  }
+
+  @override
+  String projectedTargetDateNote(String targetWeight, String date) {
+    return 'Voraussichtlich $targetWeight kg erreicht am $date';
+  }
+
+  @override
+  String projectedMaintainNote(String targetWeight) {
+    return 'Stabil bei rund $targetWeight kg pro Woche bleiben';
+  }
+
+  @override
+  String get firstScanStepTitle => 'Scanne jetzt deine erste Mahlzeit';
+
+  @override
+  String get firstScanStepSubtitle =>
+      'Fotografiere dein Essen kostenlos oder wähle unten ein vietnamesisches Beispielgericht';
+
+  @override
+  String get scanRealMealButton => 'Foto aufnehmen';
+
+  @override
+  String get pickFromGalleryButton => 'Aus Galerie wählen';
+
+  @override
+  String get trySampleDishLabel =>
+      'Kein Essen zur Hand? Teste ein vietnamesisches Beispielgericht:';
+
+  @override
+  String mealGoalPercentBadge(int percent) {
+    return 'Diese Mahlzeit = $percent % deines Tagesziels';
+  }
+
+  @override
+  String get firstScanContinueButton => 'Super, weiter';
+
+  @override
+  String get sampleDishPhoBo => 'Phở bò (Rindfleisch-Pho)';
+
+  @override
+  String get sampleDishComTam =>
+      'Cơm tấm (Bruchreis mit gegrilltem Schweinekotelett)';
+
+  @override
+  String get sampleDishBanhMi => 'Bánh mì (Vietnamesisches Baguette)';
+
+  @override
+  String get sampleDishBunBo => 'Bún bò Huế (Rindfleisch-Nudelsuppe)';
+
+  @override
+  String get sampleDishBunCha => 'Bún chả Hà Nội';
+
+  @override
+  String get sampleDishGoiCuon => 'Gỏi cuốn (Sommerrollen)';
+
+  @override
+  String get notifStepTitle => 'Erinnerung ans Mahlzeiten-Tracking';
+
+  @override
+  String get notifStepSubtitle =>
+      'Sanfte Mittags- und Abend-Erinnerungen helfen dir, deine Serie zu halten und dein Ziel zu erreichen';
+
+  @override
+  String get lunchReminderLabel => 'Mittags-Erinnerung';
+
+  @override
+  String get dinnerReminderLabel => 'Abend-Erinnerung';
+
+  @override
+  String get enableRemindersButton => 'Erinnerungen aktivieren';
+
+  @override
+  String get remindMeLaterButton => 'Später';
+
+  @override
+  String get paywallHeadlineLose => 'Nachhaltig abnehmen mit CalGo Pro';
+
+  @override
+  String get paywallHeadlineGain =>
+      'Gezielt zunehmen & Muskeln aufbauen mit CalGo Pro';
+
+  @override
+  String get paywallHeadlineMaintain =>
+      'Gewicht entspannt halten mit CalGo Pro';
+
+  @override
+  String get paywallHeadlineDefault =>
+      'Jede Mahlzeit mühelos tracken mit CalGo Pro';
+
+  @override
+  String savePercentBadge(int percent) {
+    return '$percent% sparen';
+  }
+
+  @override
+  String monthlyEquivalentNote(String price) {
+    return 'Nur $price/Monat';
+  }
+
+  @override
+  String trialOfferBadge(String period) {
+    return '$period kostenlos testen';
+  }
+
+  @override
+  String introOfferBadge(String price) {
+    return 'Einführungsangebot $price';
+  }
+
+  @override
+  String get startFreeTrialCta => 'Kostenlos testen';
+
+  @override
+  String get subscribeNowCta => 'Jetzt abonnieren';
+
+  @override
+  String get offeringsLoadError =>
+      'Store-Preise konnten nicht geladen werden. Bitte erneut versuchen.';
+
+  @override
+  String get retryButton => 'Erneut versuchen';
+
+  @override
+  String get manageSubscriptionSubtitle =>
+      'Tarif wechseln, wiederherstellen oder jederzeit kündigen';
+
+  @override
+  String get mealRemindersSheetTitle => 'Mahlzeiten-Erinnerungen';
+
+  @override
+  String get remindersOffLabel => 'Aus';
+
+  @override
+  String get linkAccountBannerTitle => 'Fortschritt in der Cloud sichern';
+
+  @override
+  String get linkAccountBannerSubtitle =>
+      'Mit Google oder Apple anmelden, um geräteübergreifend zu synchronisieren';
+
+  @override
+  String streakPillLabel(int days) {
+    return '${days}T Serie';
+  }
+
+  @override
+  String get streakSheetTitle => 'Deine Mahlzeiten-Serie';
+
+  @override
+  String get streakSheetSubtitle =>
+      'Erfasse mindestens 1 Mahlzeit pro Tag, um deine Serie zu halten';
+
+  @override
+  String get logMealTodayButton => 'Mahlzeit heute erfassen';
+
+  @override
+  String get day3SummaryTitle => 'Dein 3-Tage-Rückblick';
+
+  @override
+  String get day7SummaryTitle => 'Dein 7-Tage-Rückblick';
+
+  @override
+  String get summaryMealsLoggedLabel => 'Erfasste Mahlzeiten';
+
+  @override
+  String summaryMealsLoggedValue(int meals, int days, int totalDays) {
+    return '$meals Mahlzeiten ($days/$totalDays Tage)';
+  }
+
+  @override
+  String get summaryAvgCaloriesLabel => 'Ø kcal vs. Ziel';
+
+  @override
+  String summaryAvgCaloriesValue(int avg, int target) {
+    return '$avg / $target kcal';
+  }
+
+  @override
+  String get summaryOnTrackMessage =>
+      'Starker Rhythmus! Du bleibst genau auf Kurs bei deinem Kalorienziel.';
+
+  @override
+  String get summaryKeepGoingMessage =>
+      'Erfasse weiter täglich Mahlzeiten, damit CalGo deine Tipps verfeinern kann.';
+
+  @override
+  String get portionSizeLabel => 'Portionsgröße';
+
+  @override
+  String get portionHalf => '0,5x';
+
+  @override
+  String get portionSmall => '0,75x';
+
+  @override
+  String get portionRegular => '1x Normal';
+
+  @override
+  String get portionLarge => '1,5x Groß';
+
+  @override
+  String get portionDouble => '2x';
+
+  @override
+  String get editDishNameButton => 'Gerichtnamen ändern';
+
+  @override
+  String get lowConfidenceTitle =>
+      'Unsichere Erkennung — welches Gericht ist das?';
+
+  @override
+  String get lowConfidenceSubtitle =>
+      'Wähle den besten Treffer aus den Top-3-Vorschlägen:';
+
+  @override
+  String get chooseOtherDishName => 'Anderen Gerichtnamen eingeben';
+
+  @override
+  String get legalConsentPrefix =>
+      'Ich bin mindestens 16 Jahre alt und stimme den';
+
+  @override
+  String get legalConsentAnd => 'und der';
+
+  @override
+  String get legalConsentSuffix =>
+      'zu (einschließlich der Verarbeitung sensibler Gesundheits-/Körperdaten und internationaler Infrastruktur).';
+
+  @override
+  String get legalConsentRequired =>
+      'Bitte stimmen Sie den Nutzungsbedingungen und der Datenschutzerklärung zu, um fortzufahren.';
 }
