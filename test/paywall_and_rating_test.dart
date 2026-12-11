@@ -5,6 +5,7 @@ import 'package:calgo/providers/auth_provider.dart';
 import 'package:calgo/providers/home_provider.dart';
 import 'package:calgo/providers/onboarding_provider.dart';
 import 'package:calgo/providers/payment_provider.dart';
+import 'package:calgo/screens/onboarding/steps/discount_offer_paywall_step.dart';
 import 'package:calgo/screens/onboarding/steps/premium_paywall_step.dart';
 import 'package:calgo/screens/onboarding/steps/spin_wheel_dialog.dart';
 import 'package:calgo/services/api_service.dart';
@@ -139,7 +140,7 @@ void main() {
     expect(find.byType(SpinWheelDialog), findsNothing);
   });
 
-  testWidgets('Paywall displays monthly breakdown for year plan', (tester) async {
+  testWidgets('Paywall displays billed amount more prominently than monthly breakdown', (tester) async {
     await tester.pumpWidget(
       createTestWidget(
         const PremiumPaywallStep(
@@ -149,10 +150,48 @@ void main() {
     );
     await tester.pumpAndSettle();
 
-    // Year plan should show month price unit and 3 days trial title
+    // Year & 3-month plans should show both billed totals and subordinate monthly breakdown
     expect(find.textContaining(RegExp(r'month', caseSensitive: false)), findsWidgets);
     expect(find.textContaining(RegExp(r'year', caseSensitive: false)), findsWidgets);
     expect(find.textContaining(RegExp(r'3 days', caseSensitive: false)), findsWidgets);
+
+    final annualTotalText = tester.widget<Text>(find.text(r'$29.99'));
+    final annualMonthlySubText = tester.widget<Text>(find.text(r'$2.49 / month'));
+    expect(
+      annualTotalText.style!.fontSize!,
+      greaterThan(annualMonthlySubText.style!.fontSize!),
+    );
+
+    final threeMonthTotalText = tester.widget<Text>(find.text(r'$11.99'));
+    final threeMonthMonthlySubText = tester.widget<Text>(find.text(r'$3.99 / month'));
+    expect(
+      threeMonthTotalText.style!.fontSize!,
+      greaterThan(threeMonthMonthlySubText.style!.fontSize!),
+    );
+  });
+
+  testWidgets('Discount paywall displays billed amount more prominently than monthly breakdown', (tester) async {
+    await tester.pumpWidget(
+      createTestWidget(
+        DiscountOfferPaywallStep(
+          onDismiss: () {},
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    final primaryBanner = tester.widget<Text>(find.text(r'$19.99 / year'));
+    final cardTotal = tester.widget<Text>(find.text(r'$19.99'));
+    final cardMonthlySub = tester.widget<Text>(find.text(r'$1.66 / mo'));
+
+    expect(
+      primaryBanner.style!.fontSize!,
+      greaterThan(cardMonthlySub.style!.fontSize!),
+    );
+    expect(
+      cardTotal.style!.fontSize!,
+      greaterThan(cardMonthlySub.style!.fontSize!),
+    );
   });
 
   test('Croatian localization is supported and loads correctly', () {

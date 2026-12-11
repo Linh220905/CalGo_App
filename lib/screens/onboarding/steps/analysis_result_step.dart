@@ -322,6 +322,8 @@ class _ResultPhase extends StatefulWidget {
 
 class _ResultPhaseState extends State<_ResultPhase> {
   bool _isSaving = false;
+  bool _showSources = false;
+  final ScrollController _scrollController = ScrollController();
 
   @override
   void initState() {
@@ -333,6 +335,31 @@ class _ResultPhaseState extends State<_ResultPhase> {
         }
       });
     });
+  }
+
+  @override
+  void dispose() {
+    _scrollController.dispose();
+    super.dispose();
+  }
+
+  void _toggleSources() {
+    final willExpand = !_showSources;
+    setState(() => _showSources = willExpand);
+    if (willExpand) {
+      Future.delayed(const Duration(milliseconds: 160), () {
+        if (!mounted || !_scrollController.hasClients) return;
+        final target = (_scrollController.offset + 220).clamp(
+          0.0,
+          _scrollController.position.maxScrollExtent,
+        );
+        _scrollController.animateTo(
+          target,
+          duration: const Duration(milliseconds: 260),
+          curve: Curves.easeOutCubic,
+        );
+      });
+    }
   }
 
   @override
@@ -365,6 +392,7 @@ class _ResultPhaseState extends State<_ResultPhase> {
           children: [
             Expanded(
               child: SingleChildScrollView(
+                controller: _scrollController,
                 padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -393,11 +421,6 @@ class _ResultPhaseState extends State<_ResultPhase> {
                         .animate()
                         .fadeIn(duration: 450.ms, delay: 150.ms)
                         .slideY(begin: 0.04, end: 0),
-                    const SizedBox(height: 10),
-                    const Padding(
-                      padding: EdgeInsets.symmetric(horizontal: 4),
-                      child: CalculationSources(type: CalculationSourceType.calorieGoal),
-                    ),
                     const SizedBox(height: 14),
 
                     // ── BMI + tập luyện ──
@@ -422,43 +445,6 @@ class _ResultPhaseState extends State<_ResultPhase> {
                         ),
                       ],
                     ).animate().fadeIn(duration: 450.ms, delay: 300.ms),
-                    if (Platform.isIOS) ...[
-                      const SizedBox(height: 8),
-                      InkWell(
-                        onTap: () => launchUrl(
-                          Uri.parse(
-                            'https://pubmed.ncbi.nlm.nih.gov/14726171/',
-                          ),
-                          mode: LaunchMode.externalApplication,
-                        ),
-                        child: Row(
-                          children: [
-                            const Icon(
-                              Icons.open_in_new_rounded,
-                              size: 13,
-                              color: Color(0xFF2563EB),
-                            ),
-                            const SizedBox(width: 4),
-                            Expanded(
-                              child: Text(
-                                '${s.bmiAsianReferenceSource} • ${s.bmiAdultOnlyDisclaimer}',
-                                style: const TextStyle(
-                                  fontSize: 10.5,
-                                  fontWeight: FontWeight.w500,
-                                  color: Color(0xFF2563EB),
-                                  decoration: TextDecoration.underline,
-                                ),
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
-                    ],
-                    const SizedBox(height: 8),
-                    const Padding(
-                      padding: EdgeInsets.symmetric(horizontal: 4),
-                      child: CalculationSources(type: CalculationSourceType.activityGuidance),
-                    ),
                     const SizedBox(height: 14),
 
                     // ── Hành trình ──
@@ -488,6 +474,13 @@ class _ResultPhaseState extends State<_ResultPhase> {
                       delay: 750.ms,
                     ),
                     const SizedBox(height: 16),
+
+                    // ── Tài liệu tham khảo (thu gọn mặc định để giữ UI gọn) ──
+                    _CalculationSourcesDisclosure(
+                      expanded: _showSources,
+                      onToggle: _toggleSources,
+                    ),
+                    const SizedBox(height: 8),
                   ],
                 ),
               ),
@@ -786,12 +779,16 @@ class _StatCard extends StatelessWidget {
             children: [
               Icon(icon, size: 18, color: _kInk),
               const SizedBox(width: 6),
-              Text(
-                label,
-                style: const TextStyle(
-                  fontSize: 12,
-                  fontWeight: FontWeight.w600,
-                  color: _kMuted,
+              Expanded(
+                child: Text(
+                  label,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(
+                    fontSize: 12,
+                    fontWeight: FontWeight.w600,
+                    color: _kMuted,
+                  ),
                 ),
               ),
             ],
@@ -1129,6 +1126,135 @@ class _TaoSignature extends StatelessWidget {
           ),
         ],
       ),
+    );
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════
+// COLLAPSIBLE SOURCES DISCLOSURE
+// ═══════════════════════════════════════════════════════════════
+
+class _CalculationSourcesDisclosure extends StatelessWidget {
+  final bool expanded;
+  final VoidCallback onToggle;
+
+  const _CalculationSourcesDisclosure({
+    required this.expanded,
+    required this.onToggle,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final s = context.watch<AppSettingsProvider>().strings;
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Center(
+          child: InkWell(
+            onTap: onToggle,
+            borderRadius: BorderRadius.circular(20),
+            child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+              decoration: BoxDecoration(
+                color: _kSurface,
+                borderRadius: BorderRadius.circular(20),
+                border: Border.all(color: _kBorder),
+              ),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  const Icon(
+                    Icons.menu_book_rounded,
+                    size: 13,
+                    color: _kMuted,
+                  ),
+                  const SizedBox(width: 6),
+                  Flexible(
+                    child: Text(
+                      s.calculationSourcesTitle,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                        fontSize: 11.5,
+                        fontWeight: FontWeight.w600,
+                        color: _kMuted,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 4),
+                  Icon(
+                    expanded
+                        ? Icons.keyboard_arrow_up_rounded
+                        : Icons.keyboard_arrow_down_rounded,
+                    size: 16,
+                    color: _kMuted,
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+        AnimatedSize(
+          duration: const Duration(milliseconds: 220),
+          curve: Curves.easeOutCubic,
+          alignment: Alignment.topCenter,
+          child: expanded
+              ? Padding(
+                  padding: const EdgeInsets.only(top: 12),
+                  child: _FlatCard(
+                    padding: const EdgeInsets.all(16),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        const CalculationSources(
+                          type: CalculationSourceType.calorieGoal,
+                        ),
+                        const Divider(height: 20, color: _kBorder),
+                        const CalculationSources(
+                          type: CalculationSourceType.activityGuidance,
+                        ),
+                        if (Platform.isIOS) ...[
+                          const Divider(height: 20, color: _kBorder),
+                          InkWell(
+                            onTap: () => launchUrl(
+                              Uri.parse(
+                                'https://pubmed.ncbi.nlm.nih.gov/14726171/',
+                              ),
+                              mode: LaunchMode.externalApplication,
+                            ),
+                            child: Padding(
+                              padding: const EdgeInsets.symmetric(vertical: 4),
+                              child: Row(
+                                children: [
+                                  const Icon(
+                                    Icons.open_in_new_rounded,
+                                    size: 13,
+                                    color: Color(0xFF2563EB),
+                                  ),
+                                  const SizedBox(width: 5),
+                                  Expanded(
+                                    child: Text(
+                                      '${s.bmiAsianReferenceSource} • ${s.bmiAdultOnlyDisclaimer}',
+                                      style: const TextStyle(
+                                        fontSize: 11,
+                                        fontWeight: FontWeight.w500,
+                                        color: Color(0xFF2563EB),
+                                        decoration: TextDecoration.underline,
+                                      ),
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ),
+                        ],
+                      ],
+                    ),
+                  ),
+                )
+              : const SizedBox.shrink(),
+        ),
+      ],
     );
   }
 }

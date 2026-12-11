@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:home_widget/home_widget.dart';
 import 'package:live_activities/live_activities.dart';
+import 'package:live_activities/models/live_activity_state.dart';
 import 'notification_service.dart';
 
 class WidgetSyncService with WidgetsBindingObserver {
@@ -13,6 +14,7 @@ class WidgetSyncService with WidgetsBindingObserver {
   static const String appGroupId = 'group.com.calgo.calgo';
   static const String iOSWidgetName = 'CalGoWidget';
   static const String androidWidgetName = 'CalGoWidgetProvider';
+  static const String _liveActivityCustomId = 'calgo_live_activity';
 
   static void Function(String path)? onWidgetDeepLink;
 
@@ -24,6 +26,35 @@ class WidgetSyncService with WidgetsBindingObserver {
   bool _isUpdatingLiveActivity = false;
   Map<String, dynamic>? _pendingActivityData;
   bool? _pendingIsEnabled;
+  String? _activeLiveActivityId;
+  bool _hasHydratedActivities = false;
+
+  @visibleForTesting
+  Duration hydrationRetryDelay = const Duration(milliseconds: 150);
+
+  @visibleForTesting
+  Future<void> syncLiveActivityForTest({
+    required Map<String, dynamic> activityData,
+    required bool isEnabled,
+  }) async {
+    await _liveActivities.init(appGroupId: appGroupId);
+    return _updateLiveActivity(
+      activityData: activityData,
+      isEnabled: isEnabled,
+    );
+  }
+
+  @visibleForTesting
+  void resetForTest() {
+    _lastLiveActivityData = null;
+    _lastLiveActivityEnabled = true;
+    _isUpdatingLiveActivity = false;
+    _pendingActivityData = null;
+    _pendingIsEnabled = null;
+    _activeLiveActivityId = null;
+    _hasHydratedActivities = false;
+    hydrationRetryDelay = const Duration(milliseconds: 150);
+  }
 
   Future<void> init() {
     if (_initialized) return Future.value();
@@ -226,6 +257,22 @@ class WidgetSyncService with WidgetsBindingObserver {
     }
   }
 
+  Future<Map<String, LiveActivityState>> _fetchAllActivitiesWithHydrationRetry() async {
+    var activities = await _liveActivities.getAllActivities();
+    if (activities.isEmpty && !_hasHydratedActivities) {
+      // On cold launch, iOS ActivityKit can briefly return an empty list before
+      // hydrating persisted Live Activities from the system daemon.
+      for (var attempt = 0; attempt < 3 && activities.isEmpty; attempt++) {
+        if (hydrationRetryDelay > Duration.zero) {
+          await Future<void>.delayed(hydrationRetryDelay);
+        }
+        activities = await _liveActivities.getAllActivities();
+      }
+    }
+    _hasHydratedActivities = true;
+    return activities;
+  }
+
   Future<void> _updateLiveActivity({
     required Map<String, dynamic> activityData,
     required bool isEnabled,
@@ -253,17 +300,56 @@ class WidgetSyncService with WidgetsBindingObserver {
 
       if (!isEnabled) {
         await _liveActivities.endAllActivities();
+        _activeLiveActivityId = null;
         return;
       }
 
-      // Check for and terminate any duplicate/overlapping activities
-      final activeIds = await _liveActivities.getAllActivitiesIds();
-      if (activeIds.length > 1) {
-        for (var i = 1; i < activeIds.length; i++) {
-          try {
-            await _liveActivities.endActivity(activeIds[i]);
-          } catch (_) {}
+      final activities = await _fetchAllActivitiesWithHydrationRetry();
+      final activeIds = activities.entries
+          .where((e) => e.value == LiveActivityState.active)
+          .map((e) => e.key)
+          .toList();
+
+      if (activeIds.isNotEmpty) {
+        final keepId = (_activeLiveActivityId != null &&
+                activeIds.contains(_activeLiveActivityId))
+            ? _activeLiveActivityId!
+            : activeIds.first;
+
+        // Immediately dismiss any duplicate active activities and any zombie
+        // ended/stale/dismissed activities still visible on the Lock Screen.
+        for (final id in activities.keys) {
+          if (id != keepId) {
+            try {
+              await _liveActivities.endActivity(id);
+            } catch (_) {}
+          }
         }
+
+        try {
+          await _liveActivities.updateActivity(keepId, activityData);
+          _activeLiveActivityId = keepId;
+          return;
+        } catch (err) {
+          debugPrint(
+            'updateActivity($keepId) failed ($err), recreating single activity',
+          );
+        }
+      }
+
+      // Clean slate before creating a new Live Activity so an ended/stale
+      // activity is never left stacked underneath the new one.
+      if (activities.isNotEmpty || _activeLiveActivityId != null) {
+        await _liveActivities.endAllActivities();
+        _activeLiveActivityId = null;
+      }
+
+      // iOS only allows starting a new Live Activity while the app is in the
+      // foreground. If the user already exited the app, skip creation until
+      // the next foreground resume.
+      final lifecycle = WidgetsBinding.instance.lifecycleState;
+      if (lifecycle != null && lifecycle != AppLifecycleState.resumed) {
+        return;
       }
 
       // Calculate duration until next midnight so ActivityKit knows when it turns stale
@@ -272,24 +358,28 @@ class WidgetSyncService with WidgetsBindingObserver {
       final diff = nextMidnight.difference(now);
       final staleIn = diff.inMinutes >= 1 ? diff : const Duration(minutes: 5);
 
-      try {
-        await _liveActivities.createOrUpdateActivity(
-          'calgo_live_activity',
-          activityData,
-          removeWhenAppIsKilled: false,
-          staleIn: staleIn,
-        );
-      } catch (err) {
-        debugPrint(
-          'createOrUpdateActivity failed ($err), fallback create fresh activity',
-        );
-        await _liveActivities.endAllActivities();
-        await _liveActivities.createActivity(
-          'calgo_live_activity',
-          activityData,
-          removeWhenAppIsKilled: false,
-          staleIn: staleIn,
-        );
+      final createdId = await _liveActivities.createActivity(
+        _liveActivityCustomId,
+        activityData,
+        removeWhenAppIsKilled: false,
+        staleIn: staleIn,
+      );
+      _activeLiveActivityId = createdId;
+
+      // Belt-and-suspenders dedupe in case an older activity hydrated after creation.
+      final afterIds = await _liveActivities.getAllActivitiesIds();
+      if (afterIds.length > 1) {
+        final keepId = (createdId != null && afterIds.contains(createdId))
+            ? createdId
+            : afterIds.last;
+        _activeLiveActivityId = keepId;
+        for (final id in afterIds) {
+          if (id != keepId) {
+            try {
+              await _liveActivities.endActivity(id);
+            } catch (_) {}
+          }
+        }
       }
     } catch (e) {
       debugPrint('Live Activity update error: $e');
@@ -309,6 +399,7 @@ class WidgetSyncService with WidgetsBindingObserver {
     try {
       if (defaultTargetPlatform == TargetPlatform.iOS) {
         await _liveActivities.endAllActivities();
+        _activeLiveActivityId = null;
       } else if (defaultTargetPlatform == TargetPlatform.android) {
         await NotificationService.instance.cancelLiveActivityNotification();
       }

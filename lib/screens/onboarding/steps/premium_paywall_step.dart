@@ -913,28 +913,30 @@ class _VerticalPricingList extends StatelessWidget {
     final annualTotal = formatRecurring(annualOffer, rcAnnual, defaultAnnual);
     final annualMonthly = formatMonthly(annualOffer, rcAnnualMonthly, defaultAnnualMonthly);
     final monthPrice = formatRecurring(monthlyOffer, rcMonthly, defaultMonth);
+    final monthUnit = s.perMonthText.replaceAll('per ', '').replaceAll('mỗi ', '');
+    final yearUnit = s.perYearText.replaceAll('per ', '').replaceAll('mỗi ', '');
     final isIos = Platform.isIOS;
 
     return Column(
       children: [
-        // 1. Three-Month Plan
+        // 1. Three-Month Plan (Billed amount primary; monthly breakdown subordinate)
         _VerticalPlanCard(
           title: s.planThreeMonths,
-          subtitle: '$threeMonthTotal / ${s.planDurationThreeMonths}',
-          priceText: threeMonthMonthly,
-          unitText: '/ ${s.perMonthText.replaceAll('per ', '').replaceAll('mỗi ', '')}',
+          subtitle: '$threeMonthMonthly / $monthUnit',
+          priceText: threeMonthTotal,
+          unitText: '/ ${s.planDurationThreeMonths}',
           selected: selectedPlan == _Plan.threeMonth,
           badge: null,
           onTap: () => onChanged(_Plan.threeMonth),
         ),
         const SizedBox(height: 8),
 
-        // 2. Year Plan (Highlighted / Selected by default)
+        // 2. Year Plan (Billed amount primary; monthly breakdown subordinate)
         _VerticalPlanCard(
           title: s.planYear,
-          subtitle: '$annualTotal / ${s.perYearText.replaceAll('per ', '').replaceAll('mỗi ', '')}',
-          priceText: annualMonthly,
-          unitText: '/ ${s.perMonthText.replaceAll('per ', '').replaceAll('mỗi ', '')}',
+          subtitle: '$annualMonthly / $monthUnit',
+          priceText: annualTotal,
+          unitText: '/ $yearUnit',
           selected: selectedPlan == _Plan.annual,
           badge: s.popularMost,
           onTap: () => onChanged(_Plan.annual),
@@ -946,7 +948,7 @@ class _VerticalPricingList extends StatelessWidget {
           title: s.planMonth,
           subtitle: isIos ? s.billedMonthlyNote : s.planMonthsNote(1, monthPrice),
           priceText: monthPrice,
-          unitText: '/ ${s.perMonthText.replaceAll('per ', '').replaceAll('mỗi ', '')}',
+          unitText: '/ $monthUnit',
           selected: selectedPlan == _Plan.monthly,
           badge: null,
           onTap: () => onChanged(_Plan.monthly),

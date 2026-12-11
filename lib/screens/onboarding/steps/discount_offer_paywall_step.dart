@@ -376,7 +376,8 @@ class _DiscountOfferPaywallStepState extends State<DiscountOfferPaywallStep> {
     final yearlyTotal = rcYearly ?? discountOffer?.recurringPrice ?? fallbackYearly;
     final monthlyPrice = rcMonthlyPrice ?? discountOffer?.monthlyPrice ?? fallbackMonthly;
     final unitMonth = isVietnamese ? '/ tháng' : '/ mo';
-    final subUnitMonth = isVietnamese ? '/ tháng' : '/ monthly';
+    final yearUnit = s.perYearText.replaceAll('per ', '').replaceAll('mỗi ', '');
+    final monthUnit = s.perMonthText.replaceAll('per ', '').replaceAll('mỗi ', '');
 
     return Scaffold(
       backgroundColor: Colors.white,
@@ -477,15 +478,15 @@ class _DiscountOfferPaywallStepState extends State<DiscountOfferPaywallStep> {
                     ),
                     const SizedBox(height: 12),
 
-                    // Compact Note under Mascot
+                    // Compact Note under Mascot (Billed amount primary; monthly breakdown subordinate)
                     Text(
-                      '$monthlyPrice $subUnitMonth',
+                      '$yearlyTotal / $yearUnit',
                       textAlign: TextAlign.center,
                       style: _f(17, weight: FontWeight.w800, color: _kInk),
                     ),
                     const SizedBox(height: 2),
                     Text(
-                      s.oneTimeOfferSubtitle,
+                      '$monthlyPrice / $monthUnit · ${s.oneTimeOfferSubtitle}',
                       textAlign: TextAlign.center,
                       style: _f(11.5, color: _kMuted, weight: FontWeight.w500),
                     ),
@@ -547,7 +548,7 @@ class _DiscountOfferPaywallStepState extends State<DiscountOfferPaywallStep> {
                                       ),
                                       const SizedBox(height: 3),
                                       Text(
-                                        s.planMonthsNote(12, yearlyTotal),
+                                        '$monthlyPrice $unitMonth',
                                         style: _f(
                                           12.5,
                                           color: _kMuted,
@@ -561,7 +562,7 @@ class _DiscountOfferPaywallStepState extends State<DiscountOfferPaywallStep> {
                                   crossAxisAlignment: CrossAxisAlignment.end,
                                   children: [
                                     Text(
-                                      monthlyPrice,
+                                      yearlyTotal,
                                       style: _f(
                                         18,
                                         weight: FontWeight.w800,
@@ -569,7 +570,7 @@ class _DiscountOfferPaywallStepState extends State<DiscountOfferPaywallStep> {
                                       ),
                                     ),
                                     Text(
-                                      unitMonth,
+                                      '/ $yearUnit',
                                       style: _f(
                                         11,
                                         color: _kMuted,
